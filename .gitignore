@@ -1,0 +1,11 @@
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded data and local generated models
+data/raw/
+*.joblib
+*.pkl
