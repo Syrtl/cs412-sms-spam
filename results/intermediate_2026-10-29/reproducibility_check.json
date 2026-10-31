@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "same_predictions": true,
+    "same_split": true,
+    "same_metrics": true,
+    "source_matches": true
+  },
+  "description": "Identical frozen split, settings and seed rerun after adding structured warning capture; no model setting changed in response to test results."
+}

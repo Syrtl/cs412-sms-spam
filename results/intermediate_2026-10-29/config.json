@@ -1,0 +1,355 @@
+{
+  "protocol_written_at_utc": "2026-10-29T14:52:15.700936+00:00",
+  "run_started_at_utc": "2026-10-29T14:52:15.645008+00:00",
+  "script_sha256": "fbb5aa11f7f3632e51d13d6b1f9dbbe5daf30bc254ae5949c169db27258c58ea",
+  "data_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "seed": 412,
+  "test_size": 0.2,
+  "stratified_split": true,
+  "cv": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 412
+  },
+  "split_manifest_sha256": "1bb18ec75655aaf27899edc2de878e6c2323d172da37c192aec29cee3d9491c5",
+  "deduplication": {
+    "identity_rule": "' '.join(message.lower().split())",
+    "input_to_models": "Original message; only TfidfVectorizer's default lowercase transformation.",
+    "normalized_groups": 5159,
+    "groups_with_multiple_rows_including_conflicts": 290,
+    "conflicting_label_groups_removed": 0,
+    "conflicting_rows_removed": 0,
+    "nonconflicting_duplicate_rows_removed": 415,
+    "total_rows_removed": 415,
+    "clean_records": 5159
+  },
+  "selection_metric": "Spam-class F1 (pos_label='spam', zero_division=0).",
+  "search": {
+    "n_jobs": 1,
+    "return_train_score": false,
+    "error_score": "raise",
+    "refit": "f1_spam"
+  },
+  "methods": [
+    {
+      "method": "multinomial_nb_word",
+      "model": "multinomial_nb",
+      "features": "word",
+      "parameter_grid": {
+        "classifier__alpha": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "alpha": 1.0,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "method": "multinomial_nb_character",
+      "model": "multinomial_nb",
+      "features": "character",
+      "parameter_grid": {
+        "classifier__alpha": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "char",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          3,
+          5
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "alpha": 1.0,
+        "class_prior": null,
+        "fit_prior": true,
+        "force_alpha": true
+      }
+    },
+    {
+      "method": "logistic_regression_word",
+      "model": "logistic_regression",
+      "features": "word",
+      "parameter_grid": {
+        "classifier__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 2000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 412,
+        "solver": "liblinear",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "method": "logistic_regression_character",
+      "model": "logistic_regression",
+      "features": "character",
+      "parameter_grid": {
+        "classifier__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "char",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          3,
+          5
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 2000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 412,
+        "solver": "liblinear",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "method": "linear_svm_word",
+      "model": "linear_svm",
+      "features": "word",
+      "parameter_grid": {
+        "classifier__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "word",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": true,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 412,
+        "tol": 0.0001,
+        "verbose": 0
+      }
+    },
+    {
+      "method": "linear_svm_character",
+      "model": "linear_svm",
+      "features": "character",
+      "parameter_grid": {
+        "classifier__C": [
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "vectorizer_parameters": {
+        "analyzer": "char",
+        "binary": false,
+        "decode_error": "strict",
+        "dtype": "float64",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 1,
+        "ngram_range": [
+          3,
+          5
+        ],
+        "norm": "l2",
+        "preprocessor": null,
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": false,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "classifier_parameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": true,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 10000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 412,
+        "tol": 0.0001,
+        "verbose": 0
+      }
+    }
+  ],
+  "baseline": {
+    "method": "majority_baseline",
+    "strategy": "most_frequent"
+  },
+  "holdout_rule": "Finish all six searches before evaluating each selected pipeline and baseline once; no test-based tuning.",
+  "confusion_matrix_label_order": [
+    "ham",
+    "spam"
+  ],
+  "false_positive_rate": "ham predicted spam / all actual ham",
+  "timing_definitions": {
+    "gridsearch_seconds": "Wall-clock perf_counter duration of GridSearchCV.fit, including CV and the final full-training refit.",
+    "refit_seconds": "GridSearchCV.refit_time_ for selected pipelines; measured training fit time for the untuned majority baseline.",
+    "baseline_gridsearch_seconds": "null, because the baseline is not searched",
+    "timing_scope": "Estimator training only; excludes input download, cleaning, output serialization and test prediction."
+  },
+  "feature_count_definition": "Vocabulary size of the best estimator's vectorizer refitted on the full training partition; baseline is 0.",
+  "reproducibility_limit": "Elapsed times depend on hardware and runtime load; exact inference can depend on package versions."
+}

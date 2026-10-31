@@ -9,3 +9,13 @@ __pycache__/
 data/raw/
 *.joblib
 *.pkl
+
+# Local LaTeX compilation products
+report/*.aux
+report/*.log
+report/*.out
+report/main.pdf
+
+# Local review copies, backups, and preparation checks
+review/
+validation/

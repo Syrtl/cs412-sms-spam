@@ -1,0 +1,1033 @@
+method,row_id,test_position,true_label,predicted_label,error_type,message
+majority_baseline,1585,0,ham,ham,,"It's cool, let me know before it kicks off around  &lt;#&gt; , I'll be out and about all day"
+majority_baseline,4601,1,ham,ham,,Have you laid your airtel line to rest?
+majority_baseline,5186,2,ham,ham,,"Fuuuuck I need to stop sleepin, sup"
+majority_baseline,3188,3,ham,ham,,Happy birthday to you....dear.with lots of love.rakhesh NRI
+majority_baseline,4708,4,ham,ham,,Wow so healthy. Old airport rd lor. Cant thk of anything else. But i'll b bathing my dog later.
+majority_baseline,1420,5,ham,ham,,Lmao. Take a pic and send it to me.
+majority_baseline,836,6,ham,ham,,Surely result will offer:)
+majority_baseline,5365,7,ham,ham,,I'm in inside office..still filling forms.don know when they leave me.
+majority_baseline,4204,8,ham,ham,,Are you happy baby ? Are you alright ? Did you take that job ? I hope your fine. I send you a kiss to make you smile from across the sea ... *kiss* *kiss*
+majority_baseline,2808,9,ham,ham,,Can a not?
+majority_baseline,3685,10,ham,ham,,When did i use soc... I use it only at home... Ü dunno how 2 type it in word ar...
+majority_baseline,522,11,ham,ham,,But that's on ebay it might be less elsewhere.
+majority_baseline,4929,12,ham,ham,,Wanna do some art?! :D
+majority_baseline,693,13,ham,ham,,"Sorry to trouble u again. Can buy 4d for my dad again? 1405, 1680, 1843. All 2 big 1 small, sat n sun. Thanx."
+majority_baseline,3182,14,ham,ham,,There the size of elephant tablets & u shove um up ur ass!!
+majority_baseline,3088,15,ham,ham,,I wish that I was with you. Holding you tightly. Making you see how important you are. How much you mean to me ... How much I need you ... In my life ...
+majority_baseline,1464,16,spam,ham,false_negative,"09066362231 URGENT! Your mobile No 07xxxxxxxxx won a £2,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach YOU! call 09066362231 ASAP!"
+majority_baseline,1218,17,spam,ham,false_negative,You have 1 new voicemail. Please call 08719181513.
+majority_baseline,397,18,ham,ham,,From here after The performance award is calculated every two month.not for current one month period..
+majority_baseline,378,19,ham,ham,,You could have seen me..i did't recognise you Face.:)
+majority_baseline,5122,20,ham,ham,,Lol for real. She told my dad I have cancer
+majority_baseline,2769,21,ham,ham,,Wow v v impressed. Have funs shopping!
+majority_baseline,1001,22,ham,ham,,"Aight will do, thanks again for comin out"
+majority_baseline,190,23,ham,ham,,Have you got Xmas radio times. If not i will get it now
+majority_baseline,2403,24,spam,ham,false_negative,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)
+majority_baseline,1360,25,ham,ham,,If i start sending blackberry torch to nigeria will you find buyer for me?like 4a month. And tell dad not to buy bb from anyone oh.
+majority_baseline,4366,26,ham,ham,,So what about you. What do you remember
+majority_baseline,4134,27,ham,ham,,Hi baby ive just got back from work and i was wanting to see u allday! I hope i didnt piss u off on the phone today. If u are up give me a call xxx
+majority_baseline,3768,28,ham,ham,,Yes.mum lookin strong:)
+majority_baseline,5252,29,ham,ham,,"K I'm leaving soon, be there a little after 9"
+majority_baseline,4492,30,ham,ham,,My computer just fried the only essential part we don't keep spares of because my fucking idiot roommates looovvve leaving the thing running on full  &lt;#&gt; /7
+majority_baseline,4529,31,ham,ham,,Understand. his loss is my gain :) so do you work? School?
+majority_baseline,4450,32,ham,ham,,I sent them. Do you like?
+majority_baseline,4923,33,ham,ham,,"Its so common hearin How r u? Wat r u doing? How was ur day? So let me ask u something different. Did u smile today? If not, do it now.... Gud evng."
+majority_baseline,3538,34,ham,ham,,Oic cos me n my sis got no lunch today my dad went out... So dunno whether 2 eat in sch or wat...
+majority_baseline,1752,35,ham,ham,,Got it..mail panren paru..
+majority_baseline,879,36,spam,ham,false_negative,Sunshine Quiz Wkly Q! Win a top Sony DVD player if u know which country Liverpool played in mid week? Txt ansr to 82277. £1.50 SP:Tyrone
+majority_baseline,1777,37,ham,ham,,Did u see what I posted on your Facebook?
+majority_baseline,4067,38,ham,ham,,Dont kick coco when he's down
+majority_baseline,1006,39,ham,ham,,Umma. Did she say anything
+majority_baseline,314,40,ham,ham,,He says he'll give me a call when his friend's got the money but that he's definitely buying before the end of the week
+majority_baseline,3749,41,ham,ham,,Ü neva tell me how i noe... I'm not at home in da aft wat... 
+majority_baseline,1291,42,ham,ham,,"Hey...Great deal...Farm tour 9am to 5pm $95/pax, $50 deposit by 16 May"
+majority_baseline,809,43,ham,ham,,Boooo you always work. Just quit.
+majority_baseline,1923,44,ham,ham,,No current and food here. I am alone also
+majority_baseline,4934,45,ham,ham,,Match started.india  &lt;#&gt;  for 2
+majority_baseline,5214,46,ham,ham,,It is only yesterday true true.
+majority_baseline,4205,47,ham,ham,,C movie is juz last minute decision mah. Juz watch 2 lar but i tot ü not interested.
+majority_baseline,246,48,ham,ham,,U don't remember that old commercial?
+majority_baseline,1310,49,ham,ham,,I jokin oni lar.. Ü busy then i wun disturb ü.
+majority_baseline,554,50,ham,ham,,"Sure, if I get an acknowledgement from you that it's astoundingly tactless and generally faggy to demand a blood oath fo"
+majority_baseline,2501,51,ham,ham,,Yup i've finished c ü there...
+majority_baseline,2604,52,ham,ham,,So when you gonna get rimac access 
+majority_baseline,2095,53,spam,ham,false_negative,"Final Chance! Claim ur £150 worth of discount vouchers today! Text YES to 85023 now! SavaMob, member offers mobile! T Cs SavaMob POBOX84, M263UZ. £3.00 Subs 16"
+majority_baseline,5529,54,spam,ham,false_negative,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S.I.M. points. Call 08718738001 Identifier Code: 49557 Expires 26/11/04
+majority_baseline,3385,55,ham,ham,,K... Must book a not huh? so going for yoga basic on sunday?
+majority_baseline,3111,56,ham,ham,,Lol I was gonna last month. I cashed some in but I left &lt;#&gt; just in case. I was collecting more during the week cause they announced it on the blog.
+majority_baseline,2477,57,ham,ham,,Mm i am on the way to railway
+majority_baseline,1495,58,ham,ham,,How are you with moneY...as in to you...money aint a thing....how are you sha!
+majority_baseline,4142,59,ham,ham,,Leave it wif me lar... Ü wan to carry meh so heavy... Is da num 98321561 familiar to ü?
+majority_baseline,245,60,ham,ham,,"Although i told u dat i'm into baig face watches now but i really like e watch u gave cos it's fr u. Thanx 4 everything dat u've done today, i'm touched..."
+majority_baseline,711,61,spam,ham,false_negative,4mths half price Orange line rental & latest camera phones 4 FREE. Had your phone 11mths+? Call MobilesDirect free on 08000938767 to update now! or2stoptxt T&Cs
+majority_baseline,1195,62,spam,ham,false_negative,Sex up ur mobile with a FREE sexy pic of Jordan! Just text BABE to 88600. Then every wk get a sexy celeb! PocketBabe.co.uk 4 more pics. 16 £3/wk 087016248
+majority_baseline,2621,63,spam,ham,false_negative,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 40 matches. Please call back on 09056242159 to retrieve your messages and matches cc100p/min
+majority_baseline,1401,64,ham,ham,,You have registered Sinco as Payee. Log in at icicibank.com and enter URN  &lt;#&gt;  to confirm. Beware of frauds. Do NOT share or disclose URN to anyone.
+majority_baseline,1207,65,ham,ham,,The whole car appreciated the last two! Dad and are having a map reading semi argument but apart from that things are going ok. P.
+majority_baseline,3119,66,ham,ham,,Now am free call me pa.
+majority_baseline,3741,67,ham,ham,,Did you stitch his trouser
+majority_baseline,4812,68,ham,ham,,"Honey, can you pls find out how much they sell Predicte in Nigeria. And how many times can it be used. Its very important to have a reply before monday"
+majority_baseline,2683,69,ham,ham,,I'm on da bus going home...
+majority_baseline,210,70,ham,ham,,You please give us connection today itself before  &lt;DECIMAL&gt;  or refund the bill
+majority_baseline,1240,71,ham,ham,,"Dear relieved of westonzoyland, all going to plan this end too!"
+majority_baseline,1077,72,ham,ham,,Oi. Ami parchi na re. Kicchu kaaj korte iccha korche na. Phone ta tul na. Plz. Plz.
+majority_baseline,1438,73,ham,ham,,"I jus hope its true that  missin me cos i'm really missin him! You haven't done anything to feel guilty about, yet."
+majority_baseline,2446,74,ham,ham,,"Yes but i dont care! I need you bad, princess!"
+majority_baseline,4983,75,ham,ham,,I said its okay. Sorry
+majority_baseline,1467,76,spam,ham,false_negative,"YOU 07801543489 are guaranteed the latests Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word:COLLECT to No:83355! TC-LLC NY-USA 150p/Mt msgrcvd18+"
+majority_baseline,381,77,ham,ham,,I taught that Ranjith sir called me. So only i sms like that. Becaus hes verifying about project. Prabu told today so only pa dont mistake me..
+majority_baseline,3803,78,ham,ham,,"It's ok, at least armand's still around"
+majority_baseline,4962,79,ham,ham,,I want  &lt;#&gt;  rs da:)do you have it?
+majority_baseline,852,80,ham,ham,,U reach orchard already? U wan 2 go buy tickets first?
+majority_baseline,2144,81,ham,ham,,You see the requirements please
+majority_baseline,611,82,ham,ham,,"It's fine, imma get a drink or somethin. Want me to come find you?"
+majority_baseline,2215,83,ham,ham,,"Goodmorning, today i am late for 2hrs. Because of back pain."
+majority_baseline,4022,84,ham,ham,,University of southern california.
+majority_baseline,3079,85,ham,ham,,There is no sense in my foot and penis.
+majority_baseline,5213,86,ham,ham,,Dai i downloaded but there is only exe file which i can only run that exe after installing.
+majority_baseline,2869,87,ham,ham,,"Mum, i've sent you many many messages since i got here. I just want to know that you are actually getting them. Do enjoy the rest of your day."
+majority_baseline,5015,88,ham,ham,,"Uncle G, just checking up on you. Do have a rewarding month"
+majority_baseline,553,89,ham,ham,,"Hurry up, I've been weed-deficient for like three days"
+majority_baseline,3096,90,ham,ham,,Have you emigrated or something? Ok maybe 5.30 was a bit hopeful...
+majority_baseline,2628,91,ham,ham,,Unni thank you dear for the recharge..Rakhesh
+majority_baseline,5000,92,ham,ham,,Can you talk with me..
+majority_baseline,2768,93,spam,ham,false_negative,Married local women looking for discreet action now! 5 real matches instantly to your phone. Text MATCH to 69969 Msg cost 150p 2 stop txt stop BCMSFWC1N3XX
+majority_baseline,2821,94,ham,ham,,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*
+majority_baseline,1984,95,ham,ham,,Hey i will be late... i'm at amk. Need to drink tea or coffee
+majority_baseline,3978,96,ham,ham,,I wish u were here. I feel so alone
+majority_baseline,164,97,ham,ham,,I'm so in love with you. I'm excited each day i spend with you. You make me so happy.
+majority_baseline,4072,98,ham,ham,,Ok i wont call or disturb any one. I know all are avoiding me. I am a burden for all
+majority_baseline,3247,99,ham,ham,,"Its ok, if anybody asks abt me, u tel them..:-P"
+majority_baseline,1019,100,ham,ham,,Shall i send that exe to your mail id.
+majority_baseline,140,101,spam,ham,false_negative,You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again
+majority_baseline,1913,102,ham,ham,,Lol grr my mom is taking forever with my prescription. Pharmacy is like 2 minutes away. Ugh.
+majority_baseline,3973,103,spam,ham,false_negative,Free video camera phones with Half Price line rental for 12 mths and 500 cross ntwk mins 100 txts. Call MobileUpd8 08001950382 or Call2OptOut/674&
+majority_baseline,5048,104,ham,ham,,Desires- u going to doctor 4 liver. And get a bit stylish. Get ur hair managed. Thats it.
+majority_baseline,2442,105,ham,ham,,"Great. I'm in church now, will holla when i get out"
+majority_baseline,5149,106,ham,ham,,Oh unintentionally not bad timing. Great. Fingers  the trains play along! Will give fifteen min warning.
+majority_baseline,1230,107,spam,ham,false_negative,FREE entry into our £250 weekly comp just send the word ENTER to 84128 NOW. 18 T&C www.textcomp.com cust care 08712405020.
+majority_baseline,3903,108,ham,ham,,That depends. How would you like to be treated? :)
+majority_baseline,2380,109,ham,ham,,"Hi, Mobile no.  &lt;#&gt;  has added you in their contact list on www.fullonsms.com It s a great place to send free sms to people For more visit fullonsms.com"
+majority_baseline,329,110,ham,ham,,"I'd say that's a good sign but, well, you know my track record at reading women"
+majority_baseline,3285,111,ham,ham,,Hey tmr maybe can meet you at yck
+majority_baseline,3627,112,ham,ham,,I want to tel u one thing u should not mistake me k THIS IS THE MESSAGE THAT YOU SENT:)
+majority_baseline,2630,113,ham,ham,,Haha... They cant what... At the most tmr forfeit... haha so how?
+majority_baseline,670,114,ham,ham,,Have a good evening! Ttyl
+majority_baseline,1600,115,ham,ham,,Daddy will take good care of you :)
+majority_baseline,5169,116,ham,ham,,Y she dun believe leh? I tot i told her it's true already. I thk she muz c us tog then she believe.
+majority_baseline,2794,117,ham,ham,,Well there's still a bit left if you guys want to tonight
+majority_baseline,3534,118,ham,ham,,"Actually, my mobile is full of msg. And i m doing a work online, where i need to send them  &lt;#&gt;  sent msg i wil explain u later."
+majority_baseline,2533,119,ham,ham,,What's happening with you. Have you gotten a job and have you begun registration for permanent residency
+majority_baseline,918,120,ham,ham,,Was actually about to send you a reminder today. Have a wonderful weekend
+majority_baseline,5356,121,ham,ham,,Guai... Ü shd haf seen him when he's naughty... Ü so free today? Can go jogging...
+majority_baseline,4566,122,ham,ham,,Tell me again what your address is
+majority_baseline,286,123,ham,ham,,"Yeah I think my usual guy's still passed out from last night, if you get ahold of anybody let me know and I'll throw down"
+majority_baseline,4424,124,ham,ham,,MMM ... Fuck .... Merry Christmas to me
+majority_baseline,638,125,ham,ham,,"Sweetheart, hope you are not having that kind of day! Have one with loads of reasons to smile. Biola"
+majority_baseline,3590,126,ham,ham,,If you were/are free i can give. Otherwise nalla adi entey nattil kittum
+majority_baseline,886,127,ham,ham,,Yoyyooo u know how to change permissions for a drive in mac. My usb flash drive
+majority_baseline,1441,128,ham,ham,,In fact when do you leave? I think addie goes back to school tues or wed
+majority_baseline,4716,129,ham,ham,,Oops i thk i dun haf enuff... I go check then tell ü..
+majority_baseline,2422,130,ham,ham,,Oic... Then better quickly go bathe n settle down...
+majority_baseline,4230,131,ham,ham,,Have you started in skye
+majority_baseline,4882,132,ham,ham,,alright tyler's got a minor crisis and has to be home sooner than he thought so be here asap
+majority_baseline,2744,133,ham,ham,,No * am working on the ringing u thing but have whole houseful of screaming brats so * am pulling my hair out! Loving u
+majority_baseline,467,134,ham,ham,,great princess! I love giving and receiving oral. Doggy style is my fave position. How about you? I enjoy making love  &lt;#&gt;  times per night :)
+majority_baseline,3204,135,ham,ham,,Okay lor... Wah... like that def they wont let us go... Haha... What did they say in the terms and conditions?
+majority_baseline,3779,136,spam,ham,false_negative,"Mila, age23, blonde, new in UK. I look sex with UK guys. if u like fun with me. Text MTALK to 69866.18 . 30pp/txt 1st 5free. £1.50 increments. Help08718728876"
+majority_baseline,257,137,ham,ham,,Don't necessarily expect it to be done before you get back though because I'm just now headin out
+majority_baseline,4295,138,ham,ham,,You best watch what you say cause I get drunk as a motherfucker
+majority_baseline,3633,139,ham,ham,,Thank you princess! You are so sexy...
+majority_baseline,3955,140,spam,ham,false_negative,Refused a loan? Secured or Unsecured? Can't get credit? Call free now 0800 195 6669 or text back 'help' & we will!
+majority_baseline,1376,141,spam,ham,false_negative,"500 New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today!From ONLY £1 www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18 TXTAUCTION"
+majority_baseline,583,142,ham,ham,,Ok anyway no need to change with what you said
+majority_baseline,3384,143,ham,ham,,"Well, I meant as opposed to my drunken night of before"
+majority_baseline,3486,144,ham,ham,,Tell my  bad character which u Dnt lik in me. I'll try to change in  &lt;#&gt; . I ll add tat 2 my new year resolution. Waiting for ur reply.Be frank...good morning.
+majority_baseline,15,145,ham,ham,,I HAVE A DATE ON SUNDAY WITH WILL!!
+majority_baseline,1435,146,ham,ham,,You intrepid duo you! Have a great time and see you both soon. 
+majority_baseline,2498,147,ham,ham,,HCL chennai requires FRESHERS for voice process.Excellent english needed.Salary upto  &lt;#&gt; .Call Ms.Suman  &lt;#&gt;  for Telephonic interview -via Indyarocks.com
+majority_baseline,5232,148,ham,ham,,It means u could not keep ur words.
+majority_baseline,3864,149,ham,ham,,"Customer place, i wil cal u sir."
+majority_baseline,5140,150,spam,ham,false_negative,"YOU VE WON! Your 4* Costa Del Sol Holiday or £5000 await collection. Call 09050090044 Now toClaim. SAE, TC s, POBox334, Stockport, SK38xh, Cost£1.50/pm, Max10mins"
+majority_baseline,4143,151,ham,ham,,Beautiful truth : Expression of the face could Be seen by everyone... But the depression of heart Could be understood only By the Loved ones.. Gud Ni8;-)
+majority_baseline,1075,152,ham,ham,,Lul im gettin some juicy gossip at the hospital. Two nurses are talking about how fat they are gettin. And one thinks shes obese. Oyea.
+majority_baseline,240,153,ham,ham,,"New Theory: Argument wins d SITUATION, but loses the PERSON. So dont argue with ur friends just.. . . . kick them &amp; say, I'm always correct.!"
+majority_baseline,984,154,spam,ham,false_negative,"Congrats! 2 mobile 3G Videophones R yours. call 09063458130 now! videochat wid your mates, play java games, Dload polyPH music, noline rentl."
+majority_baseline,213,155,ham,ham,,Home so we can always chat
+majority_baseline,906,156,ham,ham,,"We're all getting worried over here, derek and taylor have already assumed the worst"
+majority_baseline,900,157,ham,ham,,"Thursday night? Yeah, sure thing, we'll work it out then"
+majority_baseline,695,158,ham,ham,,Will purchase d stuff today and mail to you. Do you have a po box number?
+majority_baseline,4717,159,ham,ham,,S:)8 min to go for lunch:)
+majority_baseline,2031,160,ham,ham,,Thanx but my birthday is over already.
+majority_baseline,3406,161,ham,ham,,Then ü ask dad to pick ü up lar... Ü wan 2 stay until 6 meh...
+majority_baseline,1896,162,spam,ham,false_negative,"FreeMsg Hey U, i just got 1 of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx (18 150p/rcvd STOP2stop)"
+majority_baseline,2236,163,ham,ham,,What's your room number again? Wanna make sure I'm knocking on the right door
+majority_baseline,3580,164,ham,ham,,They said ü dun haf passport or smth like dat.. Or ü juz send to my email account..  
+majority_baseline,1160,165,ham,ham,,Hey! There's veggie pizza... :/
+majority_baseline,2282,166,ham,ham,,R ü comin back for dinner?
+majority_baseline,4133,167,ham,ham,,"""Its Ur luck to Love someone. Its Ur fortune to Love the one who Loves U. But, its a miracle to Love a person who can't Love anyone except U..."" Gud nyt..."
+majority_baseline,2666,168,ham,ham,,He remains a bro amongst bros
+majority_baseline,485,169,ham,ham,,Thank you baby! I cant wait to taste the real thing...
+majority_baseline,421,170,spam,ham,false_negative,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p
+majority_baseline,1715,171,spam,ham,false_negative,Hard LIVE 121 chat just 60p/min. Choose your girl and connect LIVE. Call 09094646899 now! Cheap Chat UK's biggest live service. VU BCM1896WC1N3XX
+majority_baseline,2745,172,ham,ham,,But my family not responding for anything. Now am in room not went to home for diwali but no one called me and why not coming. It makes me feel like died.
+majority_baseline,3639,173,ham,ham,,You know what hook up means right?
+majority_baseline,1048,174,ham,ham,,"Do 1 thing! Change that sentence into: ""Because i want 2 concentrate in my educational career im leaving here.."""
+majority_baseline,4559,175,ham,ham,,I am in hospital da. . I will return home in evening
+majority_baseline,911,176,spam,ham,false_negative,"January Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)"
+majority_baseline,2927,177,ham,ham,,Are you coming to day for class.
+majority_baseline,4476,178,spam,ham,false_negative,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+majority_baseline,2733,179,ham,ham,,Mm feeling sleepy. today itself i shall get that dear
+majority_baseline,5489,180,ham,ham,,Ofcourse I also upload some songs
+majority_baseline,3661,181,ham,ham,,Wait.i will come out.. &lt;#&gt;  min:)
+majority_baseline,4689,182,ham,ham,,Eatin my lunch...
+majority_baseline,2491,183,ham,ham,,I have 2 docs appointments next week.:/ I'm tired of them shoving stuff up me. Ugh why couldn't I have had a normal body?
+majority_baseline,2810,184,ham,ham,,Yes princess! I want to catch you with my big strong hands...
+majority_baseline,780,185,ham,ham,,Happy New year my dear brother. I really do miss you. Just got your number and decided to send you this text wishing you only happiness. Abiola
+majority_baseline,3605,186,ham,ham,,"I'm not sure, I was just checking out what was happening around the area"
+majority_baseline,3259,187,ham,ham,,"No, but you told me you were going, before you got drunk!"
+majority_baseline,3789,188,ham,ham,,WHORE YOU ARE UNBELIEVABLE.
+majority_baseline,2903,189,spam,ham,false_negative,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send CASH to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1
+majority_baseline,1051,190,spam,ham,false_negative,18 days to Euro2004 kickoff! U will be kept informed of all the latest news and results daily. Unsubscribe send GET EURO STOP to 83222.
+majority_baseline,3868,191,ham,ham,,"Theoretically yeah, he could be able to come"
+majority_baseline,5459,192,spam,ham,false_negative,"""For the most sparkling shopping breaks from 45 per person; call 0121 2025050 or visit www.shortbreaks.org.uk"""
+majority_baseline,436,193,ham,ham,,You available now? I'm like right around hillsborough &amp;  &lt;#&gt; th
+majority_baseline,1657,194,ham,ham,,At 7 we will go ok na.
+majority_baseline,1190,195,ham,ham,,All will come alive.better correct any good looking figure there itself..
+majority_baseline,1879,196,ham,ham,,This pen thing is beyond a joke. Wont a Biro do? Don't do a masters as can't do this ever again! 
+majority_baseline,5540,197,spam,ham,false_negative,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX
+majority_baseline,1470,198,spam,ham,false_negative,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL
+majority_baseline,167,199,ham,ham,,I place all ur points on e cultures module already.
+majority_baseline,668,200,ham,ham,,Carlos'll be here in a minute if you still need to buy
+majority_baseline,5526,201,ham,ham,,Going to join tomorrow.
+majority_baseline,1270,202,spam,ham,false_negative,Can U get 2 phone NOW? I wanna chat 2 set up meet Call me NOW on 09096102316 U can cum here 2moro Luv JANE xx Calls£1/minmoremobsEMSPOBox45PO139WA
+majority_baseline,4078,203,spam,ham,false_negative,87077: Kick off a new season with 2wks FREE goals & news to ur mobile! Txt ur club name to 87077 eg VILLA to 87077
+majority_baseline,4054,204,ham,ham,,"Ya ok, then had dinner?"
+majority_baseline,2629,205,ham,ham,,I know I'm lacking on most of this particular dramastorm's details but for the most part I'm not worried about that
+majority_baseline,3653,206,ham,ham,,Want to send me a virtual hug?... I need one
+majority_baseline,5063,207,ham,ham,,"Sorry, I'll call you  later. I am in meeting sir."
+majority_baseline,2132,208,ham,ham,,Later i guess. I needa do mcat study too.
+majority_baseline,4017,209,spam,ham,false_negative,You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!
+majority_baseline,752,210,spam,ham,false_negative,"Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?"
+majority_baseline,4308,211,ham,ham,,Awww dat is sweet! We can think of something to do he he! Have a nice time tonight ill probably txt u later cos im lonely :( xxx.
+majority_baseline,487,212,ham,ham,,If we win its really no 1 side for long time.
+majority_baseline,1826,213,ham,ham,,Sent me ur email id soon
+majority_baseline,3827,214,ham,ham,,Hi. I'm always online on yahoo and would like to chat with you someday
+majority_baseline,3831,215,ham,ham,,"Sure, I'll see if I can come by in a bit"
+majority_baseline,4023,216,ham,ham,,We have to pick rayan macleran there.
+majority_baseline,410,217,ham,ham,,Headin towards busetop
+majority_baseline,4892,218,ham,ham,,Sounds like there could be a lot of time spent in that chastity device boy ... *grins* ... Or take your beatings like a good dog. Going to lounge in a nice long bath now ?
+majority_baseline,1922,219,ham,ham,,Dont know you bring some food
+majority_baseline,270,220,ham,ham,,The evo. I just had to download flash. Jealous?
+majority_baseline,2043,221,ham,ham,,Ü dun wan to watch infernal affair?
+majority_baseline,3695,222,ham,ham,,I was about to do it when i texted. I finished a long time ago and showered and er'ything!
+majority_baseline,4994,223,ham,ham,,I'm hungry buy smth home...
+majority_baseline,4791,224,ham,ham,,We're on the opposite side from where we dropped you off
+majority_baseline,5381,225,spam,ham,false_negative,"Free entry to the gr8prizes wkly comp 4 a chance to win the latest Nokia 8800, PSP or £250 cash every wk.TXT GREAT to 80878 http//www.gr8prizes.com 08715705022"
+majority_baseline,2395,226,ham,ham,,"Okey doke. I'm at home, but not dressed cos laying around ill! Speak to you later bout times and stuff. "
+majority_baseline,4381,227,ham,ham,,How are you. Just checking up on you
+majority_baseline,2206,228,ham,ham,,Raji..pls do me a favour. Pls convey my Birthday wishes to Nimya. Pls. Today is her birthday.
+majority_baseline,1530,229,ham,ham,,Hey what happen de. Are you alright.
+majority_baseline,3804,230,ham,ham,,No da. I am happy that we sit together na
+majority_baseline,2548,231,ham,ham,,Company is very good.environment is terrific and food is really nice:)
+majority_baseline,1313,232,ham,ham,,U r too much close to my heart. If u go away i will be shattered. Plz stay with me.
+majority_baseline,1979,233,spam,ham,false_negative,Reply to win £100 weekly! Where will the 2006 FIFA World Cup be held? Send STOP to 87239 to end service
+majority_baseline,771,234,ham,ham,,Lol I know! They're so dramatic. Schools already closed for tomorrow. Apparently we can't drive in the inch of snow were supposed to get.
+majority_baseline,1472,235,ham,ham,,Take some small dose tablet for fever
+majority_baseline,30,236,ham,ham,,Ahhh. Work. I vaguely remember that! What does it feel like? Lol
+majority_baseline,4572,237,spam,ham,false_negative,Wanna have a laugh? Try CHIT-CHAT on your mobile now! Logon by txting the word: CHAT and send it to No: 8883 CM PO Box 4217 London W1A 6ZF 16+ 118p/msg rcvd
+majority_baseline,1887,238,ham,ham,,I think asking for a gym is the excuse for lazy people. I jog.
+majority_baseline,1088,239,ham,ham,,I don't think he has spatula hands!
+majority_baseline,3465,240,ham,ham,,i am seeking a lady in the street and a freak in the sheets. Is that you?
+majority_baseline,1325,241,ham,ham,,I thk 50 shd be ok he said plus minus 10.. Did ü leave a line in between paragraphs?
+majority_baseline,1551,242,ham,ham,,Dude sux for snake. He got old and raiden got buff
+majority_baseline,3735,243,ham,ham,,Old Orchard near univ. How about you?
+majority_baseline,2906,244,ham,ham,,HI DARLIN I HOPE YOU HAD A NICE NIGHT I WISH I HAD COME CANT WAIT TO SEE YOU LOVE FRAN PS I WANT DIRTY ANAL SEX AND I WANT A 10 MAN GANG BANG
+majority_baseline,1924,245,ham,ham,,I'll be in sch fr 4-6... I dun haf da book in sch... It's at home...
+majority_baseline,2308,246,ham,ham,,"Aight that'll work, thanks"
+majority_baseline,3784,247,ham,ham,,How r ü going to send it to me?
+majority_baseline,39,248,ham,ham,,Anything lor... U decide...
+majority_baseline,4560,249,ham,ham,,PISS IS TALKING IS SOMEONE THAT REALISE U THAT POINT THIS AT IS IT.(NOW READ IT BACKWARDS)
+majority_baseline,3046,250,ham,ham,,Let me know how it changes in the next 6hrs. It can even be appendix but you are out of that age range. However its not impossible. So just chill and let me know in 6hrs
+majority_baseline,1194,251,ham,ham,,I was up all night too worrying about this appt. It's a shame we missed a girls night out with quizzes popcorn and you doing my hair.
+majority_baseline,4488,252,ham,ham,,have * good weekend.
+majority_baseline,3567,253,ham,ham,,"We know TAJ MAHAL as symbol of love. But the other lesser known facts 1. Mumtaz was Shahjahan's 4th wife, out of his 7 wifes. 2. Shahjahan killed Mumtaz's husband to marry her. 3. Mumtaz died in her  &lt;#&gt; th delivery. 4. He then married Mumtaz's sister. Question arises where the Hell is the LOVE?:-| -The Great Hari-"
+majority_baseline,1247,254,ham,ham,,Hello which the site to download songs its urgent pls
+majority_baseline,1191,255,ham,ham,,In that case I guess I'll see you at campus lodge
+majority_baseline,2598,256,ham,ham,,No i'm not gonna be able to. || too late notice. || i'll be home in a few weeks anyway. || what are the plans
+majority_baseline,5112,257,ham,ham,,Oh you got many responsibilities.
+majority_baseline,3179,258,ham,ham,,In meeting da. I will call you
+majority_baseline,923,259,ham,ham,,On ma way to school. Can you pls send me ashley's number
+majority_baseline,3553,260,ham,ham,,I love you both too :-)
+majority_baseline,3872,261,ham,ham,,Oh ok wait 4 me there... My lect havent finish
+majority_baseline,3492,262,ham,ham,,Huh but i got lesson at 4 lei n i was thinkin of going to sch earlier n i tot of parkin at kent vale...  
+majority_baseline,1071,263,ham,ham,,Jus finish bathing...
+majority_baseline,1040,264,ham,ham,,"Edison has rightly said, ""A fool can ask more questions than a wise man can answer"" Now you know why all of us are speechless during ViVa.. GM,GN,GE,GNT:-)"
+majority_baseline,418,265,ham,ham,,Alright i have a new goal now
+majority_baseline,2530,266,ham,ham,,jay says he'll put in  &lt;#&gt;
+majority_baseline,3906,267,spam,ham,false_negative,Your 2004 account for 07XXXXXXXXX shows 786 unredeemed points. To claim call 08719181259 Identifier code: XXXXX Expires 26.03.05
+majority_baseline,4128,268,spam,ham,false_negative,"SPJanuary Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)"
+majority_baseline,5342,269,ham,ham,,You'd like that wouldn't you? Jerk!
+majority_baseline,772,270,ham,ham,,Not getting anywhere with this damn job hunting over here!
+majority_baseline,1641,271,spam,ham,false_negative,FreeMsg:Feelin kinda lnly hope u like 2 keep me company! Jst got a cam moby wanna c my pic?Txt or reply DATE to 82242 Msg150p 2rcv Hlp 08712317606 stop to 82242
+majority_baseline,233,272,ham,ham,,Dear we are going to our rubber place
+majority_baseline,4806,273,ham,ham,,"Er, hello, things didn‘t quite go to plan – is limping slowly home followed by aa and with exhaust hanging off"
+majority_baseline,3211,274,ham,ham,,Havent mus ask if u can 1st wat. Of meet 4 lunch den u n him meet can already lor. Or u wan 2 go ask da ge 1st then confirm w me asap?
+majority_baseline,2669,275,ham,ham,,Why de. You looking good only:-)..
+majority_baseline,2204,276,ham,ham,,"(And my man carlos is definitely coming by mu tonight, no excuses)"
+majority_baseline,3220,277,ham,ham,,Don know:)this week i'm going to tirunelvai da.
+majority_baseline,1788,278,ham,ham,,"Do you know why god created gap between your fingers..? So that, One who is made for you comes &amp; fills those gaps by holding your hand with LOVE..!"
+majority_baseline,1434,279,ham,ham,,Thanks for ve lovely wisheds. You rock
+majority_baseline,2421,280,spam,ham,false_negative,SMS SERVICES For your inclusive text credits pls gotto www.comuk.net login 3qxj9 unsubscribe with STOP no extra charge help 08702840625 comuk.220cm2 9AE
+majority_baseline,3721,281,spam,ham,false_negative,"Thanks for your ringtone order, reference number X49. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989182. From: [colour=red]text[/colour]TXTstar"
+majority_baseline,4684,282,ham,ham,,"Haha yeah, 2 oz is kind of a shitload"
+majority_baseline,1383,283,ham,ham,,"We spend our days waiting for the ideal path to appear in front of us.. But what we forget is.. ""paths are made by walking.. not by waiting.."" Goodnight!"
+majority_baseline,3575,284,spam,ham,false_negative,You won't believe it but it's true. It's Incredible Txts! Reply G now to learn truly amazing things that will blow your mind. From O2FWD only 18p/txt
+majority_baseline,2925,285,ham,ham,,Fine am simply sitting.
+majority_baseline,3565,286,spam,ham,false_negative,"Auction round 4. The highest bid is now £54. Next maximum bid is £71. To bid, send BIDS e. g. 10 (to bid £10) to 83383. Good luck."
+majority_baseline,2543,287,ham,ham,,I dont. Can you send it to me. Plus how's mode.
+majority_baseline,3821,288,ham,ham,,"sorry brah, just finished the last of my exams, what up"
+majority_baseline,2092,289,ham,ham,,S:-)kallis wont play in first two odi:-)
+majority_baseline,4946,290,ham,ham,,Wrong phone! This phone! I answer this one but assume the other is people i don't well
+majority_baseline,4998,291,ham,ham,,Happy new year. Hope you are having a good semester
+majority_baseline,919,292,ham,ham,,"When people see my msgs, They think Iam addicted to msging... They are wrong, Bcoz They don\'t know that Iam addicted to my sweet Friends..!! BSLVYL"
+majority_baseline,573,293,ham,ham,,Do you know where my lab goggles went
+majority_baseline,1792,294,ham,ham,,Am not working but am up to eyes in philosophy so will text u later when a bit more free for chat...
+majority_baseline,4184,295,spam,ham,false_negative,"Urgent! Please call 0906346330. Your ABTA complimentary 4* Spanish Holiday or £10,000 cash await collection SAE T&Cs BOX 47 PO19 2EZ 150ppm 18+"
+majority_baseline,4941,296,ham,ham,,Tomarrow i want to got to court. At  &lt;DECIMAL&gt; . So you come to bus stand at 9.
+majority_baseline,614,297,ham,ham,,I have many dependents
+majority_baseline,2072,298,spam,ham,false_negative,Sexy Singles are waiting for you! Text your AGE followed by your GENDER as wither M or F E.G.23F. For gay men text your AGE followed by a G. e.g.23G.
+majority_baseline,4925,299,ham,ham,,Oh yah... We never cancel leh... Haha 
+majority_baseline,3549,300,spam,ham,false_negative,"Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel"
+majority_baseline,1593,301,ham,ham,,That's my honeymoon outfit. :)
+majority_baseline,793,302,ham,ham,,All e best 4 ur driving tmr :-)
+majority_baseline,3893,303,ham,ham,,No problem. We will be spending a lot of quality time together...
+majority_baseline,2079,304,ham,ham,,Hey hun-onbus goin 2 meet him. He wants 2go out 4a meal but I donyt feel like it cuz have 2 get last bus home!But hes sweet latelyxxx
+majority_baseline,2367,305,ham,ham,,Ok try to do week end course in coimbatore.
+majority_baseline,1520,306,ham,ham,,Shall i ask one thing if you dont mistake me.
+majority_baseline,4605,307,ham,ham,,And I don't plan on staying the night but I prolly won't be back til late
+majority_baseline,3364,308,ham,ham,,No messages on her phone. I'm holding it now
+majority_baseline,2834,309,ham,ham,,Its normally hot mail. Com you see!
+majority_baseline,3658,310,ham,ham,,Oh really?? Did you make it on air? What's your talent?
+majority_baseline,4886,311,ham,ham,,For many things its an antibiotic and it can be used for chest abdomen and gynae infections even bone infections.
+majority_baseline,995,312,ham,ham,,The Xmas story is peace.. The Xmas msg is love.. The Xmas miracle is jesus.. Hav a blessed month ahead &amp; wish U Merry Xmas...
+majority_baseline,2387,313,spam,ham,false_negative,"Someone has contacted our dating service and entered your phone becausethey fancy you! To find out who it is call from a landline 09058098002. PoBox1, W14RG 150p"
+majority_baseline,790,314,spam,ham,false_negative,"5 Free Top Polyphonic Tones call 087018728737, National Rate. Get a toppoly tune sent every week, just text SUBPOLY to 81618, £3 per pole. UnSub 08718727870."
+majority_baseline,1081,315,ham,ham,,Me too watching surya movie only. . .after 6 pm vijay movie POKKIRI
+majority_baseline,3714,316,ham,ham,,Wat u doing there?
+majority_baseline,3693,317,ham,ham,,"Sir, i am waiting for your call, once free please call me."
+majority_baseline,3552,318,ham,ham,,"Dad wanted to talk about the apartment so I got a late start, omw now"
+majority_baseline,3462,319,ham,ham,,I am back. Bit long cos of accident on a30. Had to divert via wadebridge.I had a brilliant weekend thanks. Speak soon. Lots of love
+majority_baseline,4055,320,ham,ham,,I was slept that time.you there?
+majority_baseline,2437,321,ham,ham,,Oh ya ya. I remember da. .
+majority_baseline,3341,322,ham,ham,,Babe !!!! I LOVE YOU !!!! *covers your face in kisses*
+majority_baseline,5148,323,ham,ham,,Aiyar u so poor thing... I give u my support k... Jia you! I'll think of u...
+majority_baseline,4112,324,ham,ham,,"Yo, you gonna still be in stock tomorrow/today? I'm trying to get a dubsack"
+majority_baseline,4106,325,ham,ham,,Do u hav any frnd by name ashwini in ur college?
+majority_baseline,25,326,ham,ham,,Ffffffffff. Alright no way I can meet up with you sooner?
+majority_baseline,1087,327,ham,ham,,"FR'NDSHIP is like a needle of a clock. Though V r in d same clock, V r nt able 2 met. Evn if V meet,itz only 4few seconds. Bt V alwys stay conected. Gud 9t;-)"
+majority_baseline,893,328,ham,ham,,I am great princess! What are you thinking about me? :)
+majority_baseline,508,329,ham,ham,,"Maybe westshore or hyde park village, the place near my house?"
+majority_baseline,1102,330,ham,ham,,You busy or can I come by at some point and figure out what we're doing tomorrow
+majority_baseline,834,331,spam,ham,false_negative,"Dear Voucher Holder, To claim this weeks offer, at you PC please go to http://www.e-tlp.co.uk/expressoffer Ts&Cs apply. To stop texts, txt STOP to 80062"
+majority_baseline,3861,332,spam,ham,false_negative,"Win the newest Harry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!"
+majority_baseline,2069,333,ham,ham,,Who's there say hi to our drugdealer
+majority_baseline,3516,334,ham,ham,,I always chat with you. In fact i need money can you raise me?
+majority_baseline,3519,335,ham,ham,,"So you think i should actually talk to him? Not call his boss in the morning? I went to this place last year and he told me where i could go and get my car fixed cheaper. He kept telling me today how much he hoped i would come back in, how he always regretted not getting my number, etc."
+majority_baseline,722,336,ham,ham,,Oh is it? Send me the address
+majority_baseline,441,337,ham,ham,,But i have to. I like to have love and arrange.
+majority_baseline,4307,338,ham,ham,,Yo come over carlos will be here soon
+majority_baseline,2304,339,ham,ham,,We can make a baby in yo tho
+majority_baseline,2739,340,ham,ham,,Hi Chachi tried calling u now unable to reach u .. Pl give me a missed cal once u c tiz msg  Kanagu
+majority_baseline,1931,341,spam,ham,false_negative,Free 1st week entry 2 TEXTPOD 4 a chance 2 win 40GB iPod or £250 cash every wk. Txt VPOD to 81303 Ts&Cs www.textpod.net custcare 08712405020.
+majority_baseline,2040,342,ham,ham,,Hey are we going for the lo lesson or gym? 
+majority_baseline,1198,343,ham,ham,,What he said is not the matter. My mind saying some other matter is there.
+majority_baseline,5031,344,spam,ham,false_negative,I'd like to tell you my deepest darkest fantasies. Call me 09094646631 just 60p/min. To stop texts call 08712460324 (nat rate)
+majority_baseline,5457,345,ham,ham,,Im just wondering what your doing right now?
+majority_baseline,259,346,ham,ham,,Where are you lover ? I need you ...
+majority_baseline,3708,347,ham,ham,,Reading gud habit.. Nan bari hudgi yorge pataistha ertini kano:-)
+majority_baseline,1319,348,spam,ham,false_negative,"Win the newest “Harry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!"
+majority_baseline,3577,349,ham,ham,,And do you have any one that can teach me how to ship cars.
+majority_baseline,2825,350,ham,ham,,Then u ask darren go n pick u lor... But i oso sian tmr haf 2 meet lect...
+majority_baseline,1449,351,ham,ham,,Don‘t give a flying monkeys wot they think and I certainly don‘t mind. Any friend of mine and all that!
+majority_baseline,2982,352,ham,ham,,What u mean u almost done? Done wif sleeping? But i tot u going to take a nap.. Yup i send her liao so i'm picking her up at ard 4 smth lor..
+majority_baseline,144,353,ham,ham,,"A swt thought: ""Nver get tired of doing little things 4 lovable persons.."" Coz..somtimes those little things occupy d biggest part in their Hearts.. Gud ni8"
+majority_baseline,994,354,ham,ham,,Up to ü... Ü wan come then come lor... But i din c any stripes skirt...
+majority_baseline,646,355,ham,ham,,Allo! We have braved the buses and taken on the trains and triumphed. I mean we‘re in b‘ham. Have a jolly good rest of week
+majority_baseline,3460,356,ham,ham,,Have your lunch and come quickly and open the door:)
+majority_baseline,131,357,ham,ham,,K..k:)how much does it cost?
+majority_baseline,379,358,ham,ham,,Well there's not a lot of things happening in Lindsay on New years *sighs* Some bars in Ptbo and the blue heron has something going
+majority_baseline,3340,359,ham,ham,,"K, if u bored up just come to my home.."
+majority_baseline,2298,360,spam,ham,false_negative,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 4 messages. You have 21 matches. Please call back on 09056242159 to retrieve your messages and matches
+majority_baseline,5040,361,ham,ham,,Thanks for being there for me just to talk to on saturday. You are very dear to me. I cherish having you as a brother and role model.
+majority_baseline,42,362,ham,ham,,"Did I forget to tell you ? I want you , I need you, I crave you ... But most of all ... I love you my sweet Arabian steed ... Mmmmmm ... Yummy"
+majority_baseline,696,363,ham,ham,,Ah poop. Looks like ill prob have to send in my laptop to get fixed cuz it has a gpu problem
+majority_baseline,4759,364,ham,ham,,"hey, looks like I was wrong and one of the kappa guys numbers is still on my phone, if you want I can text him and see if he's around"
+majority_baseline,496,365,ham,ham,,Are you free now?can i call now?
+majority_baseline,1918,366,ham,ham,,Fffff. Can you text kadeem or are you too far gone
+majority_baseline,4879,367,ham,ham,,The world's most happiest frnds never have the same characters... Dey just have the best understanding of their differences...
+majority_baseline,2652,368,ham,ham,,Do you like shaking your booty on the dance floor?
+majority_baseline,3940,369,ham,ham,,WHEN THE FIRST STRIKE IS A RED ONE. THE BIRD + ANTELOPE BEGIN TOPLAY IN THE FIELDOF SELFINDEPENDENCE BELIEVE THIS + THE FLOWER OF CONTENTION WILL GROW.RANDOM!
+majority_baseline,823,370,ham,ham,,On the road so cant txt
+majority_baseline,4419,371,ham,ham,," says that he's quitting at least5times a day so i wudn't take much notice of that. Nah, she didn't mind. Are you gonna see him again? Do you want to come to taunton tonight? U can tell me all about !"
+majority_baseline,922,372,ham,ham,,When u wana see it then
+majority_baseline,3994,373,ham,ham,,"Dizzamn, aight I'll ask my suitemates when I get back"
+majority_baseline,1373,374,ham,ham,,I though we shd go out n have some fun so bar in town or something – sound ok?
+majority_baseline,5473,375,ham,ham,,I thought slide is enough.
+majority_baseline,4624,376,ham,ham,,They finally came to fix the ceiling.
+majority_baseline,5017,377,ham,ham,,I think the other two still need to get cash but we can def be ready by 9
+majority_baseline,3122,378,ham,ham,,Good evening! this is roger. How are you?
+majority_baseline,2168,379,ham,ham,,"Thank you. And by the way, I just lost."
+majority_baseline,5309,380,ham,ham,,Ill be at yours in about 3 mins but look out for me
+majority_baseline,3283,381,ham,ham,,I tot it's my group mate... Lucky i havent reply... Wat time do ü need to leave... 
+majority_baseline,469,382,ham,ham,,When are you going to ride your bike?
+majority_baseline,943,383,ham,ham,,Theyre doing it to lots of places. Only hospitals and medical places are safe.
+majority_baseline,3805,384,ham,ham,,Yup song bro. No creative. Neva test quality. He said check review online.
+majority_baseline,2086,385,ham,ham,,How are you. Wish you a great semester
+majority_baseline,46,386,ham,ham,,No calls..messages..missed calls
+majority_baseline,2508,387,ham,ham,,Who u talking about?
+majority_baseline,999,388,ham,ham,,Not a lot has happened here. Feels very quiet. Beth is at her aunts and charlie is working lots. Just me and helen in at the mo. How have you been? 
+majority_baseline,514,389,ham,ham,,Lol ok your forgiven :)
+majority_baseline,3566,390,ham,ham,,Do you always celebrate NY's with your family ?
+majority_baseline,2377,391,ham,ham,,Thanx 4 2day! U r a goodmate I THINK UR RITE SARY! ASUSUAL!1 U CHEERED ME UP! LOVE U FRANYxxxxx
+majority_baseline,4439,392,ham,ham,,How come u got nothing to do?
+majority_baseline,5052,393,ham,ham,,I will vote for wherever my heart guides me
+majority_baseline,1280,394,ham,ham,,Can i meet ü at 5.. As 4 where depends on where ü wan 2 in lor..
+majority_baseline,5059,395,ham,ham,,Hey next sun 1030 there's a basic yoga course... at bugis... We can go for that... Pilates intro next sat.... Tell me what time you r free
+majority_baseline,5175,396,ham,ham,,"Aight, text me tonight and we'll see what's up"
+majority_baseline,3467,397,ham,ham,,"Haha figures, well I found the piece and priscilla's bowl"
+majority_baseline,123,398,ham,ham,,here is my new address -apples&pairs&all that malarky
+majority_baseline,2434,399,ham,ham,,Really dun bluff me leh... U sleep early too. Nite...
+majority_baseline,492,400,ham,ham,,"Sorry man my account's dry or I would, if you want we could trade back half or I could buy some shit with my credit card"
+majority_baseline,90,401,ham,ham,,"Ela kano.,il download, come wen ur free.."
+majority_baseline,3974,402,ham,ham,,WOT U UP 2 J?
+majority_baseline,2334,403,ham,ham,,We are both fine. Thanks
+majority_baseline,2522,404,ham,ham,,Misplaced your number and was sending texts to your old number. Wondering why i've not heard from you this year. All the best in your mcat. Got this number from my atlanta friends
+majority_baseline,3446,405,ham,ham,,Yes but I don't care cause I know its there!
+majority_baseline,5225,406,ham,ham,,5 nights...We nt staying at port step liao...Too ex
+majority_baseline,1669,407,ham,ham,,So now my dad is gonna call after he gets out of work and ask all these crazy questions.
+majority_baseline,366,408,ham,ham,,"Good afternoon sunshine! How dawns that day ? Are we refreshed and happy to be alive? Do we breathe in the air and smile ? I think of you, my love ... As always"
+majority_baseline,1186,409,ham,ham,,"Yo, you around? Just got my car back"
+majority_baseline,897,410,ham,ham,,"Superb Thought- ""Be grateful that u dont have everything u want. That means u still have an opportunity to be happier tomorrow than u are today."":-)"
+majority_baseline,2433,411,ham,ham,,That's good. Lets thank God. Please complete the drug. Have lots of water. And have a beautiful day.
+majority_baseline,2681,412,spam,ham,false_negative,"New Tones This week include: 1)McFly-All Ab.., 2) Sara Jorge-Shock.. 3) Will Smith-Switch.. To order follow instructions on next message"
+majority_baseline,4183,413,ham,ham,,"Ok da, i already planned. I wil pick you."
+majority_baseline,3782,414,ham,ham,,Then ur physics get a-?
+majority_baseline,1630,415,ham,ham,,Yes princess! I want to make you happy...
+majority_baseline,545,416,ham,ham,,4 oclock at mine. Just to bash out a flat plan.
+majority_baseline,757,417,ham,ham,,So why didnt you holla?
+majority_baseline,5275,418,ham,ham,,"Hello.How u doing?What u been up 2?When will u b moving out of the flat, cos I will need to arrange to pick up the lamp, etc. Take care. Hello caroline!"
+majority_baseline,3152,419,ham,ham,,Yo! Howz u? girls never rang after india. L
+majority_baseline,5331,420,ham,ham,,Sweet heart how are you?
+majority_baseline,4742,421,ham,ham,,"I keep seeing weird shit and bein all ""woah"" then realising it's actually reasonable and I'm all ""oh"""
+majority_baseline,1215,422,ham,ham,,"Yeah, probably but not sure. Ilol let u know, but personally I wuldnt bother, then again if ur goin to then I mite as well!!"
+majority_baseline,603,423,ham,ham,,If u sending her home first it's ok lor. I'm not ready yet.
+majority_baseline,4902,424,spam,ham,false_negative,"ou are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18"
+majority_baseline,4609,425,ham,ham,,Been running but only managed 5 minutes and then needed oxygen! Might have to resort to the roller option!
+majority_baseline,1661,426,ham,ham,,"Yeah, where's your class at?"
+majority_baseline,2284,427,ham,ham,,Whom you waited for yesterday
+majority_baseline,811,428,ham,ham,,Ugh I don't wanna get out of bed. It's so warm.
+majority_baseline,4953,429,ham,ham,,hi baby im sat on the bloody bus at the mo and i wont be home until about 7:30 wanna do somethin later? call me later ortxt back jess xx
+majority_baseline,5290,430,ham,ham,,Hey ! Don't forget ... You are MINE ... For ME ... My possession ... MY property ... MMM ... *childish smile* ...
+majority_baseline,619,431,ham,ham,,For my family happiness..
+majority_baseline,5002,432,ham,ham,,Well its not like you actually called someone a punto. That woulda been worse.
+majority_baseline,3077,433,ham,ham,,Take us out shopping and Mark will distract Isaiah.=D
+majority_baseline,2460,434,ham,ham,,"Cool, I'll text you when I'm on the way"
+majority_baseline,530,435,spam,ham,false_negative,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750
+majority_baseline,2465,436,ham,ham,,"Good afternoon, babe. How goes that day ? Any job prospects yet ? I miss you, my love ... *sighs* ... :-("
+majority_baseline,888,437,ham,ham,,I like to talk pa but am not able to. I dont know y.
+majority_baseline,3326,438,ham,ham,,I don wake since. I checked that stuff and saw that its true no available spaces. Pls call the embassy or send a mail to them.
+majority_baseline,717,439,ham,ham,,When i have stuff to sell i.ll tell you
+majority_baseline,2918,440,ham,ham,,What time should I tell my friend to be around?
+majority_baseline,4908,441,ham,ham,,Will you come online today night
+majority_baseline,718,442,spam,ham,false_negative,+449071512431 URGENT! This is the 2nd attempt to contact U!U have WON £1250 CALL 09071512433 b4 050703 T&CsBCM4235WC1N3XX. callcost 150ppm mobilesvary. max£7. 50
+majority_baseline,2358,443,ham,ham,,No..he joined today itself.
+majority_baseline,272,444,ham,ham,,"Come to mu, we're sorting out our narcotics situation"
+majority_baseline,168,445,spam,ham,false_negative,URGENT! We are trying to contact you. Last weekends draw shows that you have won a £900 prize GUARANTEED. Call 09061701939. Claim code S89. Valid 12hrs only
+majority_baseline,4544,446,spam,ham,false_negative,FreeMsg Hi baby wow just got a new cam moby. Wanna C a hot pic? or Fancy a chat?Im w8in 4uTxt / rply CHAT to 82242 Hlp 08712317606 Msg150p 2rcv
+majority_baseline,1473,447,ham,ham,,Oh. U must have taken your REAL Valentine out shopping first.
+majority_baseline,3373,448,ham,ham,,Tomorrow i am not going to theatre. . . So i can come wherever u call me. . . Tell me where and when to come tomorrow
+majority_baseline,2073,449,ham,ham,,Good night my dear.. Sleepwell&amp;Take care
+majority_baseline,2238,450,ham,ham,,Pls tell nelson that the bb's are no longer comin. The money i was expecting aint coming
+majority_baseline,363,451,ham,ham,,Oh ok no prob..
+majority_baseline,5397,452,ham,ham,,I dont know exactly could you ask chechi.
+majority_baseline,4195,453,ham,ham,,Ok i'm coming home now.
+majority_baseline,4026,454,ham,ham,,Wat time ü wan today?
+majority_baseline,5090,455,ham,ham,,"Good morning, im suffering from fever and dysentry ..will not be able to come to office today."
+majority_baseline,4087,456,spam,ham,false_negative,"Orange brings you ringtones from all time Chart Heroes, with a free hit each week! Go to Ringtones & Pics on wap. To stop receiving these tips reply STOP."
+majority_baseline,4754,457,ham,ham,,Well boy am I glad G wasted all night at applebees for nothing
+majority_baseline,2407,458,ham,ham,,I'm meeting Darren...
+majority_baseline,2626,459,ham,ham,,S da..al r above  &lt;#&gt;
+majority_baseline,4670,460,ham,ham,,IM REALY SOZ IMAT MY MUMS 2NITE WHAT ABOUT 2MORO 
+majority_baseline,5181,461,spam,ham,false_negative,SMS AUCTION - A BRAND NEW Nokia 7250 is up 4 auction today! Auction is FREE 2 join & take part! Txt NOKIA to 86021 now!
+majority_baseline,4146,462,ham,ham,,That's a shame! Maybe cld meet for few hrs tomo?
+majority_baseline,1354,463,ham,ham,,Let Ur Heart Be Ur Compass Ur Mind Ur Map Ur Soul Ur Guide And U Will Never loose in world....gnun - Sent via WAY2SMS.COM
+majority_baseline,3175,464,spam,ham,false_negative,"Dear Voucher Holder, To claim this weeks offer, at you PC please go to http://www.e-tlp.co.uk/reward. Ts&Cs apply."
+majority_baseline,3532,465,ham,ham,,"Tyler (getting an 8th) has to leave not long after 9, can you get here in like an hour?"
+majority_baseline,3664,466,ham,ham,,"What are you doing in langport? Sorry, but I'll probably be in bed by 9pm. It sucks being ill at xmas! When do you and go2sri lanka? "
+majority_baseline,751,467,ham,ham,,By monday next week. Give me the full gist
+majority_baseline,268,468,ham,ham,,"Not sure yet, still trying to get a hold of him"
+majority_baseline,4561,469,ham,ham,,Think + da. You wil do.
+majority_baseline,3044,470,ham,ham,,Slaaaaave ! Where are you ? Must I summon you to me all the time now ? Don't you wish to come to me on your own anymore?
+majority_baseline,2130,471,ham,ham,,Well I'm going to be an aunty!
+majority_baseline,4552,472,ham,ham,,"""Hey! do u fancy meetin me at 4 at cha  hav a lil beverage on me. if not txt or ring me and we can meet up l8r. quite tired got in at 3 v.pist ;) love Pete x x x"""
+majority_baseline,2106,473,ham,ham,,Anyway seriously hit me up when you're back because otherwise I have to light up with armand and he always has shit and/or is vomiting
+majority_baseline,689,474,ham,ham,,"Dear,Me at cherthala.in case u r coming cochin pls call bfore u start.i shall also reach accordingly.or tell me which day u r coming.tmorow i am engaged ans its holiday."
+majority_baseline,934,475,ham,ham,,So do you have samus shoulders yet
+majority_baseline,290,476,ham,ham,,"My life Means a lot to me, Not because I love my life, But because I love the people in my life, The world calls them friends, I call them my World:-).. Ge:-).."
+majority_baseline,1604,477,ham,ham,,Ok pa. Nothing problem:-)
+majority_baseline,4167,478,spam,ham,false_negative,"Dear Voucher Holder, To claim this weeks offer, at your PC please go to http://www.wtlp.co.uk/text. Ts&Cs apply."
+majority_baseline,2625,479,ham,ham,,I'm coming home 4 dinner.
+majority_baseline,326,480,ham,ham,,No problem. How are you doing?
+majority_baseline,119,481,ham,ham,,Goodo! Yes we must speak friday - egg-potato ratio for tortilla needed! 
+majority_baseline,115,482,spam,ham,false_negative,GENT! We are trying to contact you. Last weekends draw shows that you won a £1000 prize GUARANTEED. Call 09064012160. Claim Code K52. Valid 12hrs only. 150ppm
+majority_baseline,2044,483,ham,ham,,"Me not waking up until 4 in the afternoon, sup"
+majority_baseline,691,484,spam,ham,false_negative,<Forwarded from 448712404000>Please CALL 08712404000 immediately as there is an urgent message waiting for you.
+majority_baseline,4854,485,ham,ham,,I liked your new house
+majority_baseline,1541,486,ham,ham,,You're not sure that I'm not trying to make xavier smoke because I don't want to smoke after being told I smoke too much?
+majority_baseline,3200,487,ham,ham,,7 lor... Change 2 suntec... Wat time u coming?
+majority_baseline,1029,488,ham,ham,,Are you not around or just still asleep? :V
+majority_baseline,1603,489,ham,ham,,Carlos is taking his sweet time as usual so let me know when you and patty are done/want to smoke and I'll tell him to haul ass
+majority_baseline,2374,490,ham,ham,,Watching tv lor... Y she so funny we bluff her 4 wat. Izzit because she thk it's impossible between us?
+majority_baseline,3306,491,ham,ham,,IM GONNAMISSU SO MUCH!!I WOULD SAY IL SEND U A POSTCARD BUTTHERES ABOUTAS MUCH CHANCE OF MEREMEMBERIN ASTHERE IS OFSI NOT BREAKIN HIS CONTRACT!! LUV Yaxx
+majority_baseline,5519,492,ham,ham,,"Ya, i'm referin to mei's ex wat... No ah, waitin 4 u to treat, somebody shld b rich liao...So gd, den u dun have to work frm tmr onwards..."
+majority_baseline,4351,493,ham,ham,,Ü bot notes oredi... Cos i juz rem i got...
+majority_baseline,1968,494,ham,ham,,What's a feathery bowa? Is that something guys have that I don't know about?
+majority_baseline,4404,495,ham,ham,,"Good FRIENDS CaRE for each Other.. CLoSE Friends UNDERSTaND each Other... and TRUE Friends STaY forever beyond words, beyond time. Gud ni8"
+majority_baseline,386,496,spam,ham,false_negative,"Double mins and txts 4 6months FREE Bluetooth on Orange. Available on Sony, Nokia Motorola phones. Call MobileUpd8 on 08000839402 or call2optout/N9DX"
+majority_baseline,4385,497,ham,ham,,No need lar i go engin? Cos my sis at arts today...
+majority_baseline,1459,498,spam,ham,false_negative,CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA
+majority_baseline,4956,499,ham,ham,,U coming back 4 dinner rite? Dad ask me so i re confirm wif u...
+majority_baseline,3030,500,ham,ham,,You have got tallent but you are wasting.
+majority_baseline,2634,501,ham,ham,,I WILL CAL YOU SIR. In meeting
+majority_baseline,4001,502,ham,ham,,K...k...when will you give treat?
+majority_baseline,653,503,ham,ham,,I'm gonna say no. Sorry. I would but as normal am starting to panic about time. Sorry again! Are you seeing on Tuesday?
+majority_baseline,4926,504,ham,ham,,We can go 4 e normal pilates after our intro...  
+majority_baseline,4913,505,ham,ham,,Love that holiday Monday feeling even if I have to go to the dentists in an hour
+majority_baseline,916,506,ham,ham,,"Call me da, i am waiting for your call."
+majority_baseline,288,507,ham,ham,,Ok..
+majority_baseline,1676,508,ham,ham,,Nah dub but je still buff
+majority_baseline,2761,509,ham,ham,,"Can meh? Thgt some will clash... Really ah, i dun mind... I dun seen to have lost any weight... Gee..."
+majority_baseline,4056,510,ham,ham,,dont make ne plans for nxt wknd coz she wants us to come down then ok
+majority_baseline,152,511,ham,ham,,The wine is flowing and i'm i have nevering..
+majority_baseline,609,512,ham,ham,,what I meant to say is cant wait to see u again getting bored of this bridgwater banter
+majority_baseline,1343,513,ham,ham,,Just chill for another 6hrs. If you could sleep the pain is not a surgical emergency so see how it unfolds. Okay
+majority_baseline,5026,514,ham,ham,,Where you. What happen
+majority_baseline,69,515,spam,ham,false_negative,"Did you hear about the new ""Divorce Barbie""? It comes with all of Ken's stuff!"
+majority_baseline,5265,516,ham,ham,,Did you see that film:)
+majority_baseline,1018,517,spam,ham,false_negative,FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates www.getzed.co.uk POBox 36504 W45WQ norm150p/tone 16+
+majority_baseline,1288,518,ham,ham,,"Night has ended for another day, morning has come in a special way. May you smile like the sunny rays and leaves your worries at the blue blue bay. Gud mrng"
+majority_baseline,4615,519,ham,ham,,How much you got for cleaning
+majority_baseline,1339,520,ham,ham,,Then she buying today? Ü no need to c meh...
+majority_baseline,187,521,ham,ham,,Hello handsome ! Are you finding that job ? Not being lazy ? Working towards getting back that net for mummy ? Where's my boytoy now ? Does he miss me ?
+majority_baseline,1341,522,ham,ham,,Every monday..nxt week vl be completing..
+majority_baseline,56,523,ham,ham,,Do you know what Mallika Sherawat did yesterday? Find out now @  &lt;URL&gt;
+majority_baseline,1775,524,ham,ham,,"I'm not coming over, do whatever you want"
+majority_baseline,4397,525,ham,ham,,"Only just got this message, not ignoring you. Yes, i was. Shopping that is"
+majority_baseline,2579,526,ham,ham,,Hey whats up? U sleeping all morning?
+majority_baseline,2170,527,ham,ham,,Thx. All will be well in a few months
+majority_baseline,4968,528,spam,ham,false_negative,URGENT! We are trying to contact U. Todays draw shows that you have won a £2000 prize GUARANTEED. Call 09058094507 from land line. Claim 3030. Valid 12hrs only
+majority_baseline,1522,529,spam,ham,false_negative,"URGENT! Your Mobile No was awarded a £2,000 Bonus Caller Prize on 1/08/03! This is our 2nd attempt to contact YOU! Call 0871-4719-523 BOX95QU BT National Rate"
+majority_baseline,1909,530,ham,ham,,ELLO BABE U OK?
+majority_baseline,31,531,ham,ham,,"Wait that's still not all that clear, were you not sure about me being sarcastic or that that's why x doesn't want to live with us"
+majority_baseline,3067,532,ham,ham,,"Sounds good, keep me posted"
+majority_baseline,5138,533,ham,ham,,Sorry * was at the grocers.
+majority_baseline,2806,534,ham,ham,,Lil fever:) now fine:)
+majority_baseline,3722,535,ham,ham,,"Yeah why not, is the gang all ready"
+majority_baseline,1076,536,ham,ham,,Aight ill get on fb in a couple minutes
+majority_baseline,222,537,ham,ham,,Ok no prob. Take ur time.
+majority_baseline,4731,538,ham,ham,,I've reached already.
+majority_baseline,2420,539,ham,ham,,"Madam,regret disturbance.might receive a reference check from DLF Premarica.kindly be informed.Rgds,Rakhesh,Kerala."
+majority_baseline,1802,540,ham,ham,,excellent. I spent  &lt;#&gt;  years in the Air Force. Iraq and afghanistan. I am stable and honest. do you like traveling?
+majority_baseline,2180,541,ham,ham,,"I don,t think so. You don't need to be going out that late on a school night. ESPECIALLY when the one class you have is the one you missed last wednesday and probably failed a test in on friday"
+majority_baseline,1581,542,ham,ham,,"Why is that, princess? I bet the brothas are all chasing you!"
+majority_baseline,1318,543,ham,ham,,Why nothing. Ok anyway give me treat
+majority_baseline,815,544,ham,ham,,I borrow ur bag ok.
+majority_baseline,1973,545,ham,ham,,Enjoy ur life. . Good night
+majority_baseline,3266,546,ham,ham,,I will send them to your email. Do you mind  &lt;#&gt;  times per night?
+majority_baseline,209,547,ham,ham,,"Aight yo, dats straight dogg"
+majority_baseline,3725,548,ham,ham,,We left already we at orchard now.
+majority_baseline,1458,549,ham,ham,,U sleeping now.. Or you going to take? Haha.. I got spys wat.. Me online checking n replying mails lor..
+majority_baseline,2257,550,ham,ham,,"I just lov this line: ""Hurt me with the truth, I don't mind,i wil tolerat.bcs ur my someone..... But, Never comfort me with a lie"" gud ni8 and sweet dreams"
+majority_baseline,1670,551,ham,ham,,"Yes..but they said its IT.,"
+majority_baseline,3262,552,ham,ham,,I'm always looking for an excuse to be in the city.
+majority_baseline,715,553,ham,ham,,"Save yourself the stress. If the person has a dorm account, just send your account details and the money will be sent to you."
+majority_baseline,1648,554,ham,ham,,Thts wat Wright Brother did to fly..
+majority_baseline,2987,555,ham,ham,,No break time one... How... I come out n get my stuff fr ü?
+majority_baseline,1546,556,ham,ham,,After completed degree. There is no use in joining finance.
+majority_baseline,2778,557,ham,ham,,Send me your id and password
+majority_baseline,3296,558,ham,ham,,"Beautiful tomorrow never comes.. When it comes, it's already TODAY.. In the hunt of beautiful tomorrow don't waste your wonderful TODAY.. GOODMORNING:)"
+majority_baseline,5498,559,ham,ham,,"Good afternoon, my love ... How goes your day ? How did you sleep ? I hope your well, my boytoy ... I think of you ..."
+majority_baseline,5183,560,ham,ham,,"Babe! I fucking love you too !! You know? Fuck it was so good to hear your voice. I so need that. I crave it. I can't get enough. I adore you, Ahmad *kisses*"
+majority_baseline,5456,561,ham,ham,,Except theres a chick with huge boobs.
+majority_baseline,4094,562,ham,ham,,I remain unconvinced that this isn't an elaborate test of my willpower
+majority_baseline,313,563,spam,ham,false_negative,"Think ur smart ? Win £200 this week in our weekly quiz, text PLAY to 85222 now!T&Cs WinnersClub PO BOX 84, M26 3UZ. 16+. GBP1.50/week"
+majority_baseline,4270,564,ham,ham,,Hey so whats the plan this sat? 
+majority_baseline,3019,565,ham,ham,,One of the joys in lifeis waking up each daywith thoughts that somewhereSomeone cares enough tosend a warm morning greeting.. -
+majority_baseline,4338,566,ham,ham,,"Fyi I'm taking a quick shower, be at epsilon in like  &lt;#&gt;  min"
+majority_baseline,1386,567,ham,ham,,"Storming msg: Wen u lift d phne, u say ""HELLO"" Do u knw wt is d real meaning of HELLO?? . . . It's d name of a girl..! . . . Yes.. And u knw who is dat girl?? ""Margaret Hello"" She is d girlfrnd f Grahmbell who invnted telphone... . . . . Moral:One can 4get d name of a person, bt not his girlfrnd... G o o d n i g h t . . .@"
+majority_baseline,4657,568,ham,ham,,Our Prasanth ettans mother passed away last night. Just pray for her and family.
+majority_baseline,284,569,ham,ham,,Ok. I asked for money how far
+majority_baseline,3278,570,ham,ham,,Lol your right. What diet? Everyday I cheat anyway. I'm meant to be a fatty :(
+majority_baseline,1109,571,ham,ham,,From someone not to smoke when every time I've smoked in the last two weeks is because of you calling or texting me that you wanted to smoke
+majority_baseline,1296,572,ham,ham,,Aiyah u did ok already lar. E nydc at wheellock?
+majority_baseline,1797,573,ham,ham,,"I hope your alright babe? I worry that you might have felt a bit desparate when you learned the job was a fake ? I am here waiting when you come back, my love"
+majority_baseline,1787,574,ham,ham,,I dun believe u. I thk u told him.
+majority_baseline,3275,575,ham,ham,,Just finished eating. Got u a plate. NOT leftovers this time.
+majority_baseline,4428,576,ham,ham,,Was it something u ate?
+majority_baseline,4246,577,ham,ham,,"Aight, I'm chillin in a friend's room so text me when you're on the way"
+majority_baseline,3770,578,ham,ham,,Where are you call me.
+majority_baseline,1007,579,ham,ham,,Give me a sec to think think about it
+majority_baseline,495,580,ham,ham,,What class of  &lt;#&gt;  reunion?
+majority_baseline,2786,581,ham,ham,,"K, wat s tht incident?"
+majority_baseline,1388,582,ham,ham,,All e best 4 ur exam later.
+majority_baseline,2390,583,ham,ham,,"wiskey Brandy Rum Gin Beer Vodka Scotch Shampain Wine ""KUDI""yarasu dhina vaazhthukkal. .."
+majority_baseline,3876,584,ham,ham,,No. Did you multimedia message them or e-mail?
+majority_baseline,3879,585,ham,ham,,"Sorry sir, i will call you tomorrow.  senthil.hsbc"
+majority_baseline,2986,586,ham,ham,,"He said that he had a right giggle when he saw u again! You would possibly be the first person2die from NVQ, but think how much you could for! "
+majority_baseline,281,587,ham,ham,,All done? All handed in? Celebrations in full swing yet?
+majority_baseline,2875,588,ham,ham,,I dont understand your message.
+majority_baseline,4993,589,ham,ham,,"We made it! Eta at taunton is 12:30 as planned, hope that‘s still okday?! Good to see you! :-xx"
+majority_baseline,2636,590,ham,ham,,"Sorry da thangam, very very sorry i am held up with prasad."
+majority_baseline,5537,591,ham,ham,,Ok which your another number
+majority_baseline,2748,592,ham,ham,,K da:)how many page you want?
+majority_baseline,1897,593,ham,ham,,"Uh, heads up we don't have THAT much left"
+majority_baseline,1764,594,ham,ham,,Sometimes Heart Remembrs someone Very much... Forgets someone soon... Bcoz Heart will not like everyone. But liked ones will be Remembered Everytime... BSLVYL
+majority_baseline,2818,595,ham,ham,,Genius what's up. How your brother. Pls send his number to my skype.
+majority_baseline,2583,596,ham,ham,,Yup i'm elaborating on the safety aspects and some other issues..
+majority_baseline,394,597,ham,ham,,Morning only i can ok.
+majority_baseline,114,598,ham,ham,,I'm ok wif it cos i like 2 try new things. But i scared u dun like mah. Cos u said not too loud.
+majority_baseline,2535,599,ham,ham,,Glad it went well :) come over at 11 then we'll have plenty of time before claire goes to work.
+majority_baseline,2005,600,ham,ham,,S....s...india going to draw the series after many years in south african soil..
+majority_baseline,2965,601,ham,ham,,You dont know you jabo me abi.
+majority_baseline,4327,602,ham,ham,,Am only searching for good dual sim mobile pa.
+majority_baseline,2764,603,ham,ham,,ARR birthday today:) i wish him to get more oscar.
+majority_baseline,4779,604,ham,ham,,Sorry completely forgot * will pop em round this week if your still here?
+majority_baseline,5098,605,ham,ham,,K.k.this month kotees birthday know?
+majority_baseline,443,606,ham,ham,,You were supposed to wake ME up &gt;:(
+majority_baseline,4090,607,ham,ham,,He needs to stop going to bed and make with the fucking dealing
+majority_baseline,4304,608,ham,ham,,Aiyar hard 2 type. U later free then tell me then i call n scold n tell u.
+majority_baseline,1920,609,ham,ham,,Is fujitsu s series lifebook good?
+majority_baseline,1719,610,spam,ham,false_negative,WOW! The Boys R Back. TAKE THAT 2007 UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to 81303. Trackmarque Ltd info@vipclub4u.
+majority_baseline,4618,611,ham,ham,,Ü called dad oredi...
+majority_baseline,3202,612,ham,ham,,Just curious because my cuz asked what I was up to
+majority_baseline,2833,613,ham,ham,,Thanx 4 sending me home...
+majority_baseline,4239,614,ham,ham,,Life style garments account no please.
+majority_baseline,3679,615,ham,ham,,Great! So what attracts you to the brothas?
+majority_baseline,310,616,spam,ham,false_negative,"TheMob> Check out our newest selection of content, Games, Tones, Gossip, babes and sport, Keep your mobile fit and funky text WAP to 82468"
+majority_baseline,163,617,ham,ham,,New car and house for my parents.:)i have only new job in hand:)
+majority_baseline,2972,618,ham,ham,,U should make a fb list
+majority_baseline,1867,619,ham,ham,,Call to the number which is available in appointment. And ask to connect the call to waheed fathima.
+majority_baseline,298,620,ham,ham,,Unless it's a situation where YOU GO GURL would be more appropriate
+majority_baseline,1466,621,ham,ham,,Wat makes u thk i'll fall down. But actually i thk i'm quite prone 2 falls. Lucky my dad at home i ask him come n fetch me already.
+majority_baseline,4348,622,ham,ham,,You still around? I could use a half-8th
+majority_baseline,4573,623,ham,ham,,"""CHA QUITEAMUZING THATSCOOL BABE,PROBPOP IN & CU SATTHEN HUNNY 4BREKKIE! LOVE JEN XXX. PSXTRA LRG PORTIONS 4 ME PLEASE """
+majority_baseline,5116,624,ham,ham,,U definitely need a module from e humanities dis sem izzit? U wan 2 take other modules 1st?
+majority_baseline,2057,625,ham,ham,,"Sir, I am waiting for your mail."
+majority_baseline,392,626,ham,ham,,Huh so late... Fr dinner?
+majority_baseline,3375,627,ham,ham,,"Looks like you found something to do other than smoke, great job!"
+majority_baseline,2881,628,ham,ham,,U still painting ur wall?
+majority_baseline,3854,629,ham,ham,,"No, its true..k,Do u knw dis no. &lt;#&gt; ?"
+majority_baseline,3806,630,ham,ham,,"No dude, its not fake..my frnds got money, thts y i'm reffering u..if u member wit my mail link, u vl be credited  &lt;#&gt; rs and il be getiing  &lt;#&gt; rs..i can draw my acc wen it is  &lt;#&gt; rs.."
+majority_baseline,5323,631,ham,ham,,But we havent got da topic yet rite?
+majority_baseline,5266,632,ham,ham,,Pls speak with me. I wont ask anything other then you friendship.
+majority_baseline,2588,633,ham,ham,,If you don't respond imma assume you're still asleep and imma start calling n shit
+majority_baseline,5509,634,ham,ham,,God's love has no limit. God's grace has no measure. God's power has no boundaries. May u have God's endless blessings always in ur life...!! Gud ni8
+majority_baseline,2883,635,ham,ham,,Printer is cool. I mean groovy. Wine is groovying
+majority_baseline,5263,636,ham,ham,,If anyone calls for a treadmill say you'll buy it. Make sure its working. I found an ad on Craigslist selling for $ &lt;#&gt; .
+majority_baseline,1446,637,ham,ham,,Those ducking chinchillas
+majority_baseline,2378,638,ham,ham,,I'm on my way home. Went to change batt 4 my watch then go shop a bit lor.
+majority_baseline,1129,639,ham,ham,,"Height of ""Oh shit....!!"" situation: A guy throws a luv letter on a gal but falls on her brothers head whos a gay,.;-):-D"
+majority_baseline,3208,640,ham,ham,,At home also.
+majority_baseline,2567,641,ham,ham,,I told her I had a Dr appt next week. She thinks I'm gonna die. I told her its just a check. Nothing to be worried about. But she didn't listen.
+majority_baseline,4387,642,spam,ham,false_negative,Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705
+majority_baseline,714,643,spam,ham,false_negative,08714712388 between 10am-7pm Cost 10p
+majority_baseline,649,644,spam,ham,false_negative,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08715203694 Identifier Code: 40533 Expires 31/10/04
+majority_baseline,2716,645,ham,ham,,I am thinking of going down to reg for pract lessons.. Flung my advance.. Haha wat time u going?
+majority_baseline,118,646,spam,ham,false_negative,You are a winner U have been specially selected 2 receive £1000 or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810910p/min (18+) 
+majority_baseline,1328,647,ham,ham,,"Sorry, was in the bathroom, sup"
+majority_baseline,5010,648,ham,ham,,Go fool dont cheat others ok
+majority_baseline,1708,649,ham,ham,,Yes! I am a one woman man! Please tell me your likes and dislikes in bed...
+majority_baseline,5355,650,ham,ham,,Good morning princess! Have a great day!
+majority_baseline,4036,651,ham,ham,,Wot u up 2? Thout u were gonna call me!! Txt bak luv K
+majority_baseline,17,652,ham,ham,,Oh k...i'm watching here:)
+majority_baseline,5003,653,ham,ham,,"Nope. Since ayo travelled, he has forgotten his guy"
+majority_baseline,2591,654,spam,ham,false_negative,Join the UK's horniest Dogging service and u can have sex 2nite!. Just sign up and follow the instructions. Txt ENTRY to 69888 now! Nyt.EC2A.3LP.msg@150p
+majority_baseline,1663,655,ham,ham,,"You aren't coming home between class, right? I need to work out and shower!"
+majority_baseline,5088,656,ham,ham,,Sorry i missed your call. Can you please call back.
+majority_baseline,3443,657,spam,ham,false_negative,Get a FREE mobile video player FREE movie. To collect text GO to 89105. Its free! Extra films can be ordered t's and c's apply. 18 yrs only
+majority_baseline,1426,658,ham,ham,,Yes.. now only saw your message..
+majority_baseline,3379,659,ham,ham,,Yup. Wun believe wat? U really neva c e msg i sent shuhui?
+majority_baseline,862,660,ham,ham,,In work now. Going have in few min.
+majority_baseline,2710,661,ham,ham,,"Nah, I'm a perpetual DD"
+majority_baseline,1813,662,ham,ham,,Do ü all wan 2 meet up n combine all the parts? How's da rest of da project going?
+majority_baseline,1346,663,ham,ham,,Were somewhere on Fredericksburg
+majority_baseline,3118,664,ham,ham,,Uncle Abbey! Happy New Year. Abiola
+majority_baseline,803,665,ham,ham,,Appt is at &lt;TIME&gt; am. Not my fault u don't listen. I told u twice
+majority_baseline,3299,666,spam,ham,false_negative,Todays Voda numbers ending 5226 are selected to receive a ?350 award. If you hava a match please call 08712300220 quoting claim code 1131 standard rates app 
+majority_baseline,480,667,ham,ham,,"K, can I pick up another 8th when you're done?"
+majority_baseline,78,668,ham,ham,,I like you peoples very much:) but am very shy pa.
+majority_baseline,1321,669,ham,ham,,Correct. So how was work today
+majority_baseline,20,670,spam,ham,false_negative,"England v Macedonia - dont miss the goals/team news. Txt ur national team to 87077 eg ENGLAND to 87077 Try:WALES, SCOTLAND 4txt/ú1.20 POBOXox36504W45WQ 16+"
+majority_baseline,5416,671,ham,ham,,Nite nite pocay wocay luv u more than n e thing 4eva I promise ring u 2morrowxxxx
+majority_baseline,3225,672,ham,ham,,Well that must be a pain to catch
+majority_baseline,4871,673,ham,ham,,1. Tension face 2. Smiling face 3. Waste face 4. Innocent face 5.Terror face 6.Cruel face 7.Romantic face 8.Lovable face 9.decent face  &lt;#&gt; .joker face.
+majority_baseline,774,674,ham,ham,,"idc get over here, you are not weaseling your way out of this shit twice in a row"
+majority_baseline,4237,675,spam,ham,false_negative,FREEMSG: Our records indicate you may be entitled to 3750 pounds for the Accident you had. To claim for free reply with YES to this msg. To opt out text STOP
+majority_baseline,4335,676,ham,ham,,Y bishan lei... I tot ü say lavender? 
+majority_baseline,576,677,ham,ham,,Nope i waiting in sch 4 daddy... 
+majority_baseline,2362,678,ham,ham,,"Had the money issue weigh me down but thanks to you, I can breathe easier now. I.ll make sure you dont regret it. Thanks."
+majority_baseline,3151,679,ham,ham,,"Sorry,  in meeting I'll call you later"
+majority_baseline,3810,680,ham,ham,,Mm you ask him to come its enough :-)
+majority_baseline,3603,681,ham,ham,,"Jay told me already, will do"
+majority_baseline,3754,682,ham,ham,,Why are u up so early?
+majority_baseline,4229,683,ham,ham,,Buy one egg for me da..please:)
+majority_baseline,5477,684,ham,ham,,Where's mummy's boy ? Is he being good or bad ? Is he being positive or negative ? Why is mummy being made to wait? Hmmmm?
+majority_baseline,859,685,ham,ham,,Hai ana tomarrow am coming on morning.  &lt;DECIMAL&gt;  ill be there in sathy then we ll go to RTO office. Reply me after came to home.
+majority_baseline,4277,686,ham,ham,,Haiyoh... Maybe your hamster was jealous of million
+majority_baseline,4095,687,ham,ham,,"""Life is nothing wen v get everything"". But ""life is everything wen v miss something "". Real value of people wil be realized only in their absence.... gud mrng"
+majority_baseline,2034,688,ham,ham,,"Yes, i'm small kid.. And boost is the secret of my energy.."
+majority_baseline,802,689,spam,ham,false_negative,"Last Chance! Claim ur £150 worth of discount vouchers today! Text SHOP to 85023 now! SavaMob, offers mobile! T Cs SavaMob POBOX84, M263UZ. £3.00 Sub. 16"
+majority_baseline,4715,690,ham,ham,,Big brother‘s really scraped the barrel with this shower of social misfits
+majority_baseline,875,691,ham,ham,,Ugh its been a long day. I'm exhausted. Just want to cuddle up and take a nap
+majority_baseline,3917,692,ham,ham,,Ard 530 lor. I ok then message ü lor.
+majority_baseline,2449,693,ham,ham,,Tmr then ü brin lar... Aiya later i come n c lar... Mayb ü neva set properly ü got da help sheet wif ü...
+majority_baseline,3423,694,spam,ham,false_negative,Welcome! Please reply with your AGE and GENDER to begin. e.g 24M
+majority_baseline,4898,695,ham,ham,,2 and half years i missed your friendship:-)
+majority_baseline,2486,696,ham,ham,,Only if you promise your getting out as SOON as you can. And you'll text me in the morning to let me know you made it in ok.
+majority_baseline,2699,697,ham,ham,,Can you use foreign stamps for whatever you send them off for? 
+majority_baseline,1658,698,ham,ham,,Yes I posted a couple of pics on fb. There's still snow outside too. I'm just waking up :)
+majority_baseline,548,699,ham,ham,,I know but you need to get hotel now. I just got my invitation but i had to apologise. Cali is to sweet for me to come to some english bloke's weddin
+majority_baseline,3061,700,ham,ham,,"Dear all, as we know  &lt;#&gt; th is the  &lt;#&gt; th birthday of our loving Gopalettan. We are planning to give a small gift on that day. Those who like to participate in that you are welcome. Please contact our admin team for more details"
+majority_baseline,2363,701,ham,ham,,Hi. I'm sorry i missed your call. Can you pls call back.
+majority_baseline,3499,702,ham,ham,,"Oh, the grand is having a bit of a party but it doesn't mention any cover charge so it's probably first come first served"
+majority_baseline,5156,703,ham,ham,,Haven't left yet so probably gonna be here til dinner
+majority_baseline,2441,704,ham,ham,,Rightio. 11.48 it is then. Well arent we all up bright and early this morning.
+majority_baseline,2783,705,ham,ham,,Then its most likely called Mittelschmertz. Google it. If you dont have paracetamol dont worry it will go.
+majority_baseline,4975,706,ham,ham,,Oops I was in the shower when u called. Hey a parking garage collapsed at university hospital. See I'm not crazy. Stuff like that DOES happen.
+majority_baseline,433,707,ham,ham,,Does she usually take fifteen fucking minutes to respond to a yes or no question
+majority_baseline,4669,708,ham,ham,,I send the print  outs da.
+majority_baseline,3904,709,ham,ham,,"Right on brah, see you later"
+majority_baseline,4753,710,spam,ham,false_negative,Your weekly Cool-Mob tones are ready to download !This weeks new Tones include: 1) Crazy Frog-AXEL F>>> 2) Akon-Lonely>>> 3) Black Eyed-Dont P >>>More info in n
+majority_baseline,2793,711,ham,ham,,"… we r stayin here an extra week, back next wed. How did we do in the rugby this weekend? Hi to and and , c u soon """
+majority_baseline,2496,712,ham,ham,,"You at mu? You should try to figure out how much money everyone has for gas and alcohol, jay and I are trying to figure out our weed budget"
+majority_baseline,4571,713,ham,ham,,At WHAT TIME should i come tomorrow
+majority_baseline,556,714,ham,ham,,I‘ll have a look at the frying pan in case it‘s cheap or a book perhaps. No that‘s silly a frying pan isn‘t likely to be a book
+majority_baseline,4256,715,ham,ham,,"How about clothes, jewelry, and trips?"
+majority_baseline,4298,716,spam,ham,false_negative,Please CALL 08712402578 immediately as there is an urgent message waiting for you
+majority_baseline,4864,717,spam,ham,false_negative,**FREE MESSAGE**Thanks for using the Auction Subscription Service. 18 . 150p/MSGRCVD 2 Skip an Auction txt OUT. 2 Unsubscribe txt STOP CustomerCare 08718726270
+majority_baseline,4681,718,ham,ham,,Sry da..jst nw only i came to home..
+majority_baseline,2056,719,ham,ham,,Y so late but i need to go n get da laptop...
+majority_baseline,1865,720,ham,ham,,I'll let you know when it kicks in
+majority_baseline,627,721,ham,ham,,"Haha good to hear, I'm officially paid and on the market for an 8th"
+majority_baseline,956,722,spam,ham,false_negative,Filthy stories and GIRLS waiting for your
+majority_baseline,582,723,ham,ham,,Huh so early.. Then ü having dinner outside izzit?
+majority_baseline,4226,724,ham,ham,,Double eviction this week - Spiral and Michael and good riddance to them!
+majority_baseline,4442,725,ham,ham,,I've got it down to a tea. not sure which flavour
+majority_baseline,3162,726,ham,ham,,How much did ur hdd casing cost.
+majority_baseline,1755,727,ham,ham,,Jus came back fr lunch wif my sis only. U leh?
+majority_baseline,3528,728,ham,ham,,"""HEY BABE! FAR 2 SPUN-OUT 2 SPK AT DA MO... DEAD 2 DA WRLD. BEEN SLEEPING ON DA SOFA ALL DAY, HAD A COOL NYTHO, TX 4 FONIN HON, CALL 2MWEN IM BK FRMCLOUD 9! J X"""
+majority_baseline,3793,729,spam,ham,false_negative,"Twinks, bears, scallies, skins and jocks are calling now. Don't miss the weekend's fun. Call 08712466669 at 10p/min. 2 stop texts call 08712460324(nat rate)"
+majority_baseline,3526,730,ham,ham,,Yeah that'd pretty much be the best case scenario
+majority_baseline,4147,731,ham,ham,,Lol I would but despite these cramps I like being a girl.
+majority_baseline,2459,732,ham,ham,,K.k..how is your sister kids?
+majority_baseline,3830,733,ham,ham,,Where are you ? What are you doing ? Are yuou working on getting the pc to your mom's ? Did you find a spot that it would work ? I need you
+majority_baseline,4347,734,ham,ham,,Enjoy urself tmr...
+majority_baseline,4107,735,ham,ham,,Jus finish my lunch on my way home lor... I tot u dun wan 2 stay in sch today...
+majority_baseline,2812,736,ham,ham,,Mm so you asked me not to call radio
+majority_baseline,3348,737,ham,ham,,U're welcome... Caught u using broken english again...
+majority_baseline,868,738,ham,ham,,"Same here, but I consider walls and bunkers and shit important just because I never play on peaceful but I guess your place is high enough that it don't matter"
+majority_baseline,3869,739,ham,ham,,"Alright we're hooked up, where you guys at"
+majority_baseline,3609,740,ham,ham,,I have no idea where you are
+majority_baseline,4828,741,ham,ham,,"Haha, just what I was thinkin"
+majority_baseline,4610,742,ham,ham,,We live in the next  &lt;#&gt; mins
+majority_baseline,3403,743,ham,ham,,Thanks honey. Have a great day.
+majority_baseline,3840,744,ham,ham,,Went to pay rent. So i had to go to the bank to authorise the payment.
+majority_baseline,4018,745,ham,ham,,In which place i can get rooms cheap:-)
+majority_baseline,3339,746,ham,ham,,I AM AT THE GAS STATION. GO THERE.
+majority_baseline,2775,747,spam,ham,false_negative,How come it takes so little time for a child who is afraid of the dark to become a teenager who wants to stay out all night?
+majority_baseline,1682,748,ham,ham,,Okay... We wait ah
+majority_baseline,2253,749,ham,ham,,hope things went well at 'doctors' ;) reminds me i still need 2go.did u c d little thing i left in the lounge?
+majority_baseline,952,750,ham,ham,,"Awesome, lemme know whenever you're around"
+majority_baseline,2970,751,ham,ham,,"Mostly sports type..lyk footbl,crckt.."
+majority_baseline,5210,752,ham,ham,,"Babe, I'm answering you, can't you see me ? Maybe you'd better reboot YM ... I got the photo ... It's great !"
+majority_baseline,1911,753,ham,ham,,Then u going ikea str aft dat?
+majority_baseline,1228,754,spam,ham,false_negative,Reply with your name and address and YOU WILL RECEIVE BY POST a weeks completely free accommodation at various global locations www.phb1.com ph:08700435505150p
+majority_baseline,3106,755,ham,ham,,That's y i said it's bad dat all e gals know u... Wat u doing now?
+majority_baseline,4992,756,spam,ham,false_negative,Phony £350 award - Todays Voda numbers ending XXXX are selected to receive a £350 award. If you have a match please call 08712300220 quoting claim code 3100 standard rates app
+majority_baseline,4274,757,ham,ham,,Where to get those?
+majority_baseline,890,758,ham,ham,,You unbelievable faglord
+majority_baseline,5024,759,ham,ham,,Yes its possible but dint try. Pls dont tell to any one k
+majority_baseline,3860,760,ham,ham,,R u still working now?
+majority_baseline,2694,761,spam,ham,false_negative,"Urgent Urgent! We have 800 FREE flights to Europe to give away, call B4 10th Sept & take a friend 4 FREE. Call now to claim on 09050000555. BA128NNFWFLY150ppm"
+majority_baseline,1709,762,ham,ham,,Was doing my test earlier. I appreciate you. Will call you tomorrow.
+majority_baseline,1959,763,ham,ham,,Take something for pain. If it moves however to any side in the next 6hrs see a doctor.
+majority_baseline,1344,764,ham,ham,,Yeah I'll try to scrounge something up
+majority_baseline,3562,765,ham,ham,,Lol I know! Hey someone did a great inpersonation of flea on the forums. I love it!
+majority_baseline,2088,766,ham,ham,,Dude how do you like the buff wind.
+majority_baseline,883,767,ham,ham,,"see, i knew giving you a break a few times woul lead to you always wanting to miss curfew. I was gonna gibe you 'til one, but a MIDNIGHT movie is not gonna get out til after 2. You need to come home. You need to getsleep and, if anything, you need to b studdying ear training."
+majority_baseline,1330,768,ham,ham,,My exam is for february 4. Wish you a great day.
+majority_baseline,787,769,ham,ham,,"She was supposed to be but couldn't make it, she's still in town though"
+majority_baseline,2609,770,ham,ham,,:-) yeah! Lol. Luckily i didn't have a starring role like you!
+majority_baseline,4513,771,ham,ham,,"Sorry I missed you babe. I was up late and slept in. I hope you enjoy your driving lesson, boytoy. I miss you too ... *teasing kiss*"
+majority_baseline,4272,772,ham,ham,,Great. Hope you are using your connections from mode men also cos you can never know why old friends can lead you to today
+majority_baseline,2287,773,ham,ham,,"Hi, wkend ok but journey terrible. Wk not good as have huge back log of marking to do"
+majority_baseline,2610,774,ham,ham,,Hello madam how are you ?
+majority_baseline,1863,775,ham,ham,,Aiyah then i wait lor. Then u entertain me. Hee...
+majority_baseline,344,776,ham,ham,,Where u been hiding stranger?
+majority_baseline,1185,777,ham,ham,,Am i that much bad to avoid like this?
+majority_baseline,4600,778,ham,ham,,I'm stuck in da middle of da row on da right hand side of da lt... 
+majority_baseline,4915,779,spam,ham,false_negative,"Goal! Arsenal 4 (Henry, 7 v Liverpool 2 Henry scores with a simple shot from 6 yards from a pass by Bergkamp to give Arsenal a 2 goal margin after 78 mins."
+majority_baseline,3000,780,ham,ham,,No b4 Thursday
+majority_baseline,3576,781,ham,ham,,Yeah sure I'll leave in a min
+majority_baseline,1115,782,ham,ham,,"No I'm good for the movie, is it ok if I leave in an hourish?"
+majority_baseline,854,783,ham,ham,,No da if you run that it activate the full version da.
+majority_baseline,311,784,ham,ham,,Where are the garage keys? They aren't on the bookshelf
+majority_baseline,2513,785,ham,ham,,Er yep sure. Props?
+majority_baseline,146,786,ham,ham,,Yes see ya not on the dot
+majority_baseline,4103,787,spam,ham,false_negative,GSOH? Good with SPAM the ladies?U could b a male gigolo? 2 join the uk's fastest growing mens club reply ONCALL. mjzgroup. 08714342399.2stop reply STOP. msg@£1.50rcvd
+majority_baseline,1423,788,ham,ham,,Do you work all this week ?
+majority_baseline,3669,789,ham,ham,,"Honey ? Sweetheart ? Darling ? Sexy buns ? Sugar plum ? Loverboy ? I miss you, boytoy ... *smacks your ass* Did you go to the gym too ?"
+majority_baseline,5344,790,ham,ham,,And of course you should make a stink!
+majority_baseline,2175,791,ham,ham,,"Hiya, had a good day? Have you spoken to since the weekend?"
+majority_baseline,1917,792,ham,ham,,Its not that time of the month nor mid of the time?
+majority_baseline,5524,793,ham,ham,,You are a big chic. Common. Declare
+majority_baseline,1244,794,ham,ham,,Nobody can decide where to eat and dad wants Chinese
+majority_baseline,4703,795,ham,ham,,I liked the new mobile
+majority_baseline,1619,796,ham,ham,,Did u download the fring app?
+majority_baseline,2700,797,spam,ham,false_negative,FROM 88066 LOST £12 HELP
+majority_baseline,2942,798,spam,ham,false_negative,You have 1 new message. Please call 08712400200.
+majority_baseline,2011,799,ham,ham,,"I can't keep going through this. It was never my intention to run you out, but if you choose to do that rather than keep the room clean so *I* don't have to say no to visitors, then maybe that's the best choice. Yes, I wanted you to be embarassed, so maybe you'd feel for once how I feel when i have a friend who wants to drop buy and i have to say no, as happened this morning. I've tried everything. I don't know what else to do."
+majority_baseline,4536,800,ham,ham,,I have no money 4 steve mate! !
+majority_baseline,1992,801,ham,ham,,HI DARLIN IVE JUST GOT BACK AND I HAD A REALLY NICE NIGHT AND THANKS SO MUCH FOR THE LIFT SEE U TOMORROW XXX
+majority_baseline,454,802,ham,ham,,K:)k:)what are detail you want to transfer?acc no enough?
+majority_baseline,4632,803,ham,ham,,Everybody had fun this evening. Miss you.
+majority_baseline,2665,804,spam,ham,false_negative,8007 FREE for 1st week! No1 Nokia tone 4 ur mob every week just txt NOKIA to 8007 Get txting and tell ur mates www.getzed.co.uk POBox 36504 W4 5WQ norm 150p/tone 16+
+majority_baseline,3128,805,ham,ham,,U coming 2 pick me?
+majority_baseline,3660,806,ham,ham,,R u here yet? I'm wearing blue shirt n black pants.
+majority_baseline,2767,807,ham,ham,, and  picking them up from various points
+majority_baseline,2172,808,ham,ham,,"""CAN I PLEASE COME UP NOW IMIN TOWN.DONTMATTER IF URGOIN OUTL8R,JUST REALLYNEED 2DOCD.PLEASE DONTPLEASE DONTIGNORE MYCALLS,U NO THECD ISV.IMPORTANT TOME 4 2MORO"""
+majority_baseline,3022,809,ham,ham,,I thank you so much for all you do with selflessness. I love you plenty.
+majority_baseline,3641,810,ham,ham,,Wat's da model num of ur phone?
+majority_baseline,3408,811,ham,ham,,"""HEY DAS COOL... IKNOW ALL 2 WELLDA PERIL OF STUDENTFINANCIAL CRISIS!SPK 2 U L8R."""
+majority_baseline,3107,812,ham,ham,,Or remind me in a few hrs.
+majority_baseline,4465,813,ham,ham,,He said i look pretty wif long hair wat. But i thk he's cutting quite short 4 me leh.
+majority_baseline,5466,814,ham,ham,,U GOIN OUT 2NITE?
+majority_baseline,5055,815,ham,ham,,Lmao you know me so well...
+majority_baseline,4548,816,ham,ham,,Never try alone to take the weight of a tear that comes out of ur heart and falls through ur eyes... Always remember a STUPID FRIEND is here to share... BSLVYL
+majority_baseline,2790,817,ham,ham,,Ü got wat to buy tell us then ü no need to come in again.
+majority_baseline,1112,818,ham,ham,,Ok ill tell the company
+majority_baseline,1492,819,ham,ham,,"Cant believe i said so many things to you this morning when all i really wanted to say was good morning, i love you! Have a beautiful morning. See you in the library later."
+majority_baseline,3936,820,ham,ham,,How come guoyang go n tell her? Then u told her?
+majority_baseline,1720,821,ham,ham,,"As in missionary hook up, doggy hook up, standing...|"
+majority_baseline,2952,822,ham,ham,,Where are you ? You said you would be here when I woke ... :-(
+majority_baseline,4286,823,ham,ham,,Yes. I come to nyc for audiitions and am trying to relocate.
+majority_baseline,985,824,ham,ham,,LOOK AT THE FUCKIN TIME. WHAT THE FUCK YOU THINK IS UP
+majority_baseline,2941,825,ham,ham,,Are you ok. What happen to behave like this
+majority_baseline,3802,826,spam,ham,false_negative,We tried to contact you re your reply to our offer of a Video Handset? 750 anytime any networks mins? UNLIMITED TEXT? Camcorder? Reply or call 08000930705 NOW
+majority_baseline,590,827,ham,ham,,Ya srsly better than yi tho
+majority_baseline,2109,828,ham,ham,,"Hmmm ... And imagine after you've come home from that having to rub my feet, make me dinner and help me get ready for my date ! Are you sure your ready for that kind of life ?"
+majority_baseline,2141,829,ham,ham,,But i juz remembered i gotta bathe my dog today..
+majority_baseline,2209,830,ham,ham,,Usually the body takes care of it buy making sure it doesnt progress. Can we pls continue this talk on saturday.
+majority_baseline,2114,831,spam,ham,false_negative,You are a winner you have been specially selected to receive £1000 cash or a £2000 award. Speak to a live operator to claim call 087123002209am-7pm. Cost 10p
+majority_baseline,4813,832,ham,ham,,E admin building there? I might b slightly earlier... I'll call u when i'm reaching...
+majority_baseline,3911,833,ham,ham,,Serious? What like proper tongued her
+majority_baseline,2340,834,ham,ham,,"Alright, see you in a bit"
+majority_baseline,4799,835,spam,ham,false_negative,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com
+majority_baseline,5423,836,ham,ham,,I dont know oh. Hopefully this month.
+majority_baseline,2727,837,ham,ham,,No. But we'll do medical missions to nigeria
+majority_baseline,759,838,ham,ham,,"Faith makes things possible,Hope makes things work,Love makes things beautiful,May you have all three this Christmas!Merry Christmas!"
+majority_baseline,1497,839,ham,ham,,Hey gals.. Anyone of u going down to e driving centre tmr?
+majority_baseline,3500,840,ham,ham,,You said to me before i went back to bed that you can't sleep for anything.
+majority_baseline,3720,841,ham,ham,,Cool. Do you like swimming? I have a pool and jacuzzi at my house.
+majority_baseline,3484,842,spam,ham,false_negative,Do you want a NEW video phone750 anytime any network mins 150 text for only five pounds per week call 08000776320 now or reply for delivery tomorrow
+majority_baseline,766,843,ham,ham,,"Wishing you and your family Merry ""X"" mas and HAPPY NEW Year in advance.."
+majority_baseline,3919,844,ham,ham,,Eh ur laptop got no stock lei... He say mon muz come again to take a look c got a not...
+majority_baseline,214,845,ham,ham,,K:)k:)good:)study well.
+majority_baseline,4153,846,ham,ham,,Ü comin to fetch us oredi...
+majority_baseline,4262,847,ham,ham,,Are you plans with your family set in stone ?
+majority_baseline,3712,848,ham,ham,,ARE YOU IN TOWN? THIS IS V. IMPORTANT
+majority_baseline,4482,849,ham,ham,,"Y cant u try new invention to fly..i'm not joking.,"
+majority_baseline,459,850,ham,ham,,I hope you that's the result of being consistently intelligent and kind. Start asking him about practicum links and keep your ears open and all the best. ttyl
+majority_baseline,1119,851,spam,ham,false_negative,"449050000301 You have won a £2,000 price! To claim, call 09050000301."
+majority_baseline,44,852,ham,ham,,WHO ARE YOU SEEING?
+majority_baseline,3342,853,ham,ham,,"Like I made him throw up when we were smoking in our friend's car one time, it was awesome"
+majority_baseline,754,854,ham,ham,,Dont gimme that lip caveboy
+majority_baseline,2662,855,ham,ham,,Want to finally have lunch today?
+majority_baseline,2376,856,ham,ham,,Dunno lei he neva say...
+majority_baseline,1080,857,ham,ham,,Convey my regards to him
+majority_baseline,5018,858,ham,ham,,Hey gals...U all wanna meet 4 dinner at nìte? 
+majority_baseline,1258,859,ham,ham,,"Not yet chikku..going to room nw, i'm in bus.."
+majority_baseline,3310,860,ham,ham,,But i'm surprised she still can guess right lor...
+majority_baseline,3673,861,ham,ham,,Yup. Thk of u oso boring wat.
+majority_baseline,3307,862,ham,ham,,Ee msg na poortiyagi odalebeku: Hanumanji 7 name 1-Hanuman 2-Bajarangabali 3-Maruti 4-Pavanaputra 5-Sankatmochan 6-Ramaduth 7-Mahaveer ee 7 name  &lt;#&gt;  janarige ivatte kalisidare next saturday olage ondu good news keluviri...! Maretare inde 1 dodda problum nalli siguviri idu matra  &lt;#&gt; % true.. Don't neglet.
+majority_baseline,5490,863,spam,ham,false_negative,2p per min to call Germany 08448350055 from your BT line. Just 2p per min. Check PlanetTalkInstant.com for info & T's & C's. Text stop to opt out
+majority_baseline,2859,864,ham,ham,,Today i'm not workin but not free oso... Gee... Thgt u workin at ur fren's shop ? 
+majority_baseline,3787,865,ham,ham,,Let me know if you need anything else. Salad or desert or something... How many beers shall i get?
+majority_baseline,1674,866,spam,ham,false_negative,URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050001295 from land line. Claim A21. Valid 12hrs only
+majority_baseline,4275,867,ham,ham,,"Kind of. Just missed train cos of asthma attack, nxt one in half hr so driving in. not sure where to park."
+majority_baseline,4380,868,ham,ham,,"Doing nothing, then u not having dinner w us?"
+majority_baseline,1516,869,ham,ham,,K:)all the best:)congrats...
+majority_baseline,5007,870,ham,ham,,Guess which pub im in? Im as happy as a pig in clover or whatever the saying is! 
+majority_baseline,2766,871,ham,ham,,"Open rebtel with firefox. When it loads just put plus sign in the user name place, and it will show you two numbers. The lower number is my number. Once you pick that number the pin will display okay!"
+majority_baseline,3055,872,ham,ham,,Pls send me the correct name da.
+majority_baseline,3696,873,ham,ham,,Ok im not sure what time i finish tomorrow but i wanna spend the evening with you cos that would be vewy vewy lubly! Love me xxx
+majority_baseline,4665,874,ham,ham,,No. Yes please. Been swimming?
+majority_baseline,3109,875,ham,ham,,Hi. Happy New Year. I dont mean to intrude but can you pls let me know how much tuition you paid last semester and how much this semester is. Thanks
+majority_baseline,1971,876,spam,ham,false_negative,You have won a guaranteed £200 award or even £1000 cashto claim UR award call free on 08000407165 (18+) 2 stop getstop on 88222 PHP
+majority_baseline,1041,877,ham,ham,,They just talking thats it de. They wont any other.
+majority_baseline,4732,878,ham,ham,,I dont know ask to my brother. Nothing problem some thing that. Just i told .
+majority_baseline,2111,879,ham,ham,,Lara said she can loan me  &lt;#&gt; .
+majority_baseline,1227,880,ham,ham,,"sir, you will receive the account no another 1hr time. Sorry for the delay."
+majority_baseline,1594,881,ham,ham,,Will it help if we propose going back again tomorrow
+majority_baseline,1740,882,ham,ham,,K go and sleep well. Take rest:-).
+majority_baseline,5367,883,spam,ham,false_negative,Call 09095350301 and send our girls into erotic ecstacy. Just 60p/min. To stop texts call 08712460324 (nat rate)
+majority_baseline,3863,884,spam,ham,false_negative,Free Msg: Ringtone!From: http://tms. widelive.com/index. wml?id=1b6a5ecef91ff9*37819&first=true18:0430-JUL-05
+majority_baseline,1858,885,ham,ham,,"Say this slowly.? GOD,I LOVE YOU &amp; I NEED YOU,CLEAN MY HEART WITH YOUR BLOOD.Send this to Ten special people &amp; u c miracle tomorrow, do it,pls,pls do it..."
+majority_baseline,2964,886,ham,ham,,"""NONE!NOWHERE IKNO DOESDISCOUNT!SHITINNIT"""
+majority_baseline,2757,887,ham,ham,,We r outside already.
+majority_baseline,3951,888,ham,ham,,HMM yeah if your not too grooved out! And im looking forward to my pound special :)
+majority_baseline,4449,889,ham,ham,,Please tell me you have some of that special stock you were talking about
+majority_baseline,3878,890,ham,ham,,did u get that message
+majority_baseline,2466,891,ham,ham,,They will pick up and drop in car.so no problem..
+majority_baseline,5259,892,ham,ham,,Well she's in for a big surprise!
+majority_baseline,4410,893,ham,ham,,Take care and sleep well.you need to learn to change in life.you only need to get CONVINCED on that.i will wait but no more conversations between us.GET CONVINCED by that time.Your family is over for you in many senses.respect them but not overemphasise.or u have no role in my life.
+majority_baseline,783,894,ham,ham,,"Hmmm ... I thought we said 2 hours slave, not 3 ... You are late ... How should I punish you ?"
+majority_baseline,3134,895,ham,ham,,I've been barred from all B and Q stores for life!?This twat in orange dungerees came up to me and asked if I wanted decking? So I got the first punch in!!
+majority_baseline,4737,896,ham,ham,,Oh k:)after that placement there ah?
+majority_baseline,70,897,ham,ham,,I plane to give on this month end.
+majority_baseline,1732,898,ham,ham,,Doing project w frens lor. 
+majority_baseline,5025,899,ham,ham,,Anyway holla at me whenever you're around because I need an excuse to go creep on people in sarasota
+majority_baseline,4787,900,spam,ham,false_negative,"Urgent -call 09066649731from Landline. Your complimentary 4* Ibiza Holiday or £10,000 cash await collection SAE T&Cs PO BOX 434 SK3 8WP 150ppm 18+"
+majority_baseline,799,901,ham,ham,,"""Petey boy whereare you me and all your friendsare in theKingshead come down if you canlove Nic"""
+majority_baseline,3508,902,ham,ham,,Nite...
+majority_baseline,1928,903,ham,ham,,"Dont give a monkeys wot they think and i certainly don't mind. Any friend of mine&all that! Just don't sleep wiv , that wud be annoyin!"
+majority_baseline,4771,904,ham,ham,,watever reLation u built up in dis world only thing which remains atlast iz lonlines with lotz n lot memories! feeling..
+majority_baseline,4843,905,ham,ham,,"Hmmm.... Mayb can try e shoppin area one, but forgot e name of hotel..."
+majority_baseline,5357,906,ham,ham,,Aiyo cos i sms ü then ü neva reply so i wait 4 ü to reply lar. I tot ü havent finish ur lab wat.
+majority_baseline,4818,907,ham,ham,,Anything is valuable in only 2 situations: First- Before getting it... Second- After loosing it...
+majority_baseline,1763,908,ham,ham,,"Got ur mail Dileep.thank you so muchand look forward to lots of support...very less contacts here,remember one venugopal you mentioned.tomorrow if not late,i shall try to come up till there.goodnight dear."
+majority_baseline,2803,909,ham,ham,,Depends on where u going lor.
+majority_baseline,2504,910,ham,ham,,"Ola would get back to you maybe not today but I ve told him you can be his direct link in the US in getting cars he bids for online, you arrange shipping and you get a cut. Or U????? For a partnership where U????? Invest money for shipping and he takes care of the rest!U??Wud b self reliant soon dnt worry"
+majority_baseline,551,911,ham,ham,,Ok give me 5 minutes I think I see her. BTW you're my alibi. You were cutting my hair the whole time.
+majority_baseline,1873,912,ham,ham,,Dont know supports ass and srt i thnk. I think ps3 can play through usb too
+majority_baseline,4007,913,ham,ham,,", ow u dey.i paid 60,400thousad.i told  u would call . "
+majority_baseline,1282,914,ham,ham,,Oh ho. Is this the first time u use these type of words
+majority_baseline,5315,915,ham,ham,,Here got ur favorite oyster... N got my favorite sashimi... Ok lar i dun say already... Wait ur stomach start rumbling...
+majority_baseline,730,916,ham,ham,,Exactly. Anyways how far. Is jide her to study or just visiting
+majority_baseline,1387,917,ham,ham,,That's ok. I popped in to ask bout something and she said you'd been in. Are you around tonght wen this girl comes?
+majority_baseline,973,918,ham,ham,,"Haha awesome, omw back now then"
+majority_baseline,5558,919,ham,ham,,Yeh. Indians was nice. Tho it did kane me off a bit he he. We shud go out 4 a drink sometime soon. Mite hav 2 go 2 da works 4 a laugh soon. Love Pete x x
+majority_baseline,4960,920,ham,ham,,Why didn't u call on your lunch?
+majority_baseline,5255,921,ham,ham,,You do your studies alone without anyones help. If you cant no need to study.
+majority_baseline,54,922,ham,ham,,"Wow. I never realized that you were so embarassed by your accomodations. I thought you liked it, since i was doing the best i could and you always seemed so happy about ""the cave"". I'm sorry I didn't and don't have more to give. I'm sorry i offered. I'm sorry your room was so embarassing."
+majority_baseline,3304,923,ham,ham,,Stop calling everyone saying I might have cancer. My throat hurts to talk. I can't be answering everyones calls. If I get one more call I'm not babysitting on Monday
+majority_baseline,1553,924,ham,ham,,In e msg jus now. U said thanks for gift.
+majority_baseline,3231,925,spam,ham,false_negative,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1
+majority_baseline,4489,926,ham,ham,,Miss call miss call khelate kintu opponenter miss call dhorte lage. Thats d rule. One with great phone receiving quality wins.
+majority_baseline,4773,927,ham,ham,,Hi..i got the money da:)
+majority_baseline,1098,928,spam,ham,false_negative,Dear Subscriber ur draw 4 £100 gift voucher will b entered on receipt of a correct ans. When was Elvis Presleys Birthday? TXT answer to 80062
+majority_baseline,733,929,ham,ham,,No he didn't. Spring is coming early yay!
+majority_baseline,1624,930,spam,ham,false_negative,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094599
+majority_baseline,338,931,ham,ham,,Cool. So how come you havent been wined and dined before?
+majority_baseline,2692,932,spam,ham,false_negative,sports fans - get the latest sports news str* 2 ur mobile 1 wk FREE PLUS a FREE TONE Txt SPORT ON to 8007 www.getzed.co.uk 0870141701216+ norm 4txt/120p 
+majority_baseline,972,933,ham,ham,,"Yar lor he wan 2 go c horse racing today mah, so eat earlier lor. I ate chicken rice. U?"
+majority_baseline,4181,934,ham,ham,,Can ü send me a copy of da report?
+majority_baseline,3985,935,ham,ham,,Nationwide auto centre (or something like that) on Newport road. I liked them there
+majority_baseline,4790,936,ham,ham,,"Thanx. Yup we coming back on sun. Finish dinner going back 2 hotel now. Time flies, we're tog 4 exactly a mth today. Hope we'll haf many more mths to come..."
+majority_baseline,960,937,ham,ham,,My sort code is  and acc no is . The bank is natwest. Can you reply to confirm i've sent this to the right person!
+majority_baseline,3881,938,ham,ham,,She left it very vague. She just said she would inform the person in accounting about the delayed rent and that i should discuss with the housing agency about my renting another place. But checking online now and all places around usc are  &lt;#&gt;  and up
+majority_baseline,889,939,ham,ham,,Y dun cut too short leh. U dun like ah? She failed. She's quite sad.
+majority_baseline,1851,940,ham,ham,,You got job in wipro:)you will get every thing in life in 2 or 3 years.
+majority_baseline,3497,941,spam,ham,false_negative,"Wan2 win a Meet+Greet with Westlife 4 U or a m8? They are currently on what tour? 1)Unbreakable, 2)Untamed, 3)Unkempt. Text 1,2 or 3 to 83049. Cost 50p +std text"
+majority_baseline,539,942,ham,ham,,Or maybe my fat fingers just press all these buttons and it doesn't know what to do.
+majority_baseline,3730,943,ham,ham,,The search 4 happiness is 1 of d main sources of unhappiness! Accept life the way it comes! U will find happiness in every moment u live.
+majority_baseline,847,944,ham,ham,,Meanwhile in the shit suite: xavier decided to give us  &lt;#&gt;  seconds of warning that samantha was coming over and is playing jay's guitar to impress her or some shit. Also I don't think doug realizes I don't live here anymore
+majority_baseline,1756,945,ham,ham,,How is your schedule next week? I am out of town this weekend.
+majority_baseline,1623,946,ham,ham,,"Living is very simple.. Loving is also simple.. Laughing is too simple.. Winning is tooo simple.. But, being 'SIMPLE' is very difficult.. Gud nte.:-"
+majority_baseline,3399,947,ham,ham,,Heehee that was so funny tho
+majority_baseline,4679,948,ham,ham,,Wewa is 130. Iriver 255. All 128 mb.
+majority_baseline,1145,949,ham,ham,,And is there a way you can send shade's stuff to her. And she has been wonderful too.
+majority_baseline,3482,950,ham,ham,,What was she looking for?
+majority_baseline,944,951,spam,ham,false_negative,How about getting in touch with folks waiting for company? Just txt back your NAME and AGE to opt in! Enjoy the community (150p/SMS)
+majority_baseline,5319,952,ham,ham,,Jus finish watching tv... U?
+majority_baseline,2082,953,ham,ham,,Where is it. Is there any opening for mca.
+majority_baseline,3614,954,ham,ham,,"K, my roommate also wants a dubsack and another friend may also want some so plan on bringing extra, I'll tell you when they know for sure"
+majority_baseline,1892,955,ham,ham,,Ok but knackered. Just came home and went to sleep! Not good at this full time work lark.
+majority_baseline,180,956,ham,ham,,Text her. If she doesnt reply let me know so i can have her log in
+majority_baseline,1086,957,ham,ham,,For me the love should start with attraction.i should feel that I need her every time around me.she should be the first thing which comes in my thoughts.I would start the day and end it with her.she should be there every time I dream.love will be then when my every breath has her name.my life should happen around her.my life will be named to her.I would cry for her.will give all my happiness and take all her sorrows.I will be ready to fight with anyone for her.I will be in love when I will be doing the craziest things for her.love will be when I don't have to proove anyone that my girl is the most beautiful lady on the whole planet.I will always be singing praises for her.love will be when I start up making chicken curry and end up makiing sambar.life will be the most beautiful then.will get every morning and thank god for the day because she is with me.I would like to say a lot..will tell later..
+majority_baseline,3703,958,ham,ham,,Shall i get my pouch?
+majority_baseline,1514,959,ham,ham,,"Hey sweet, I was wondering when you had a moment if you might come to me ? I want to send a file to someone but it won't go over yahoo for them because their connection sucks, remember when you set up that page for me to go to and download the format disc ? Could you tell me how to do that ? Or do you know some other way to download big files ? Because they can download stuff directly from the internet. Any help would be great, my prey ... *teasing kiss*"
+majority_baseline,3387,960,ham,ham,,Ok can...
+majority_baseline,1767,961,ham,ham,,Hi this is yijue... It's regarding the 3230 textbook it's intro to algorithms second edition... I'm selling it for $50...
+majority_baseline,1799,962,ham,ham,,Can i get your opinion on something first?
+majority_baseline,1038,963,ham,ham,,"No my blankets are sufficient, thx"
+majority_baseline,1057,964,ham,ham,,I'm at work. Please call
+majority_baseline,4427,965,ham,ham,,Just now saw your message.it k da:)
+majority_baseline,1348,966,ham,ham,,Is it ok if I stay the night here? Xavier has a sleeping bag and I'm getting tired
+majority_baseline,1962,967,spam,ham,false_negative,Guess what! Somebody you know secretly fancies you! Wanna find out who it is? Give us a call on 09065394973 from Landline DATEBox1282EssexCM61XN 150p/min 18
+majority_baseline,5504,968,spam,ham,false_negative,PRIVATE! Your 2003 Account Statement for 07808247860 shows 800 un-redeemed S. I. M. points. Call 08719899229 Identifier Code: 40411 Expires 06/11/04
+majority_baseline,3084,969,ham,ham,,"And very importantly, all we discuss is between u and i only."
+majority_baseline,4890,970,ham,ham,,You have to pls make a note of all she.s exposed to. Also find out from her school if anyone else was vomiting. Is there a dog or cat in the house? Let me know later.
+majority_baseline,202,971,ham,ham,,I sent you  &lt;#&gt;  bucks
+majority_baseline,3060,972,spam,ham,false_negative,You are now unsubscribed all services. Get tons of sexy babes or hunks straight to your phone! go to http://gotbabes.co.uk. No subscriptions.
+majority_baseline,666,973,ham,ham,,Yes baby! We can study all the positions of the kama sutra ;)
+majority_baseline,4739,974,ham,ham,,"Nt only for driving even for many reasons she is called BBD..thts it chikku, then hw abt dvg cold..heard tht vinobanagar violence hw is the condition..and hw ru ? Any problem?"
+majority_baseline,4495,975,ham,ham,,"LOL .. *grins* .. I'm not babe, but thanks for thinking of me!"
+majority_baseline,1335,976,ham,ham,,"Oh... Icic... K lor, den meet other day..."
+majority_baseline,4734,977,ham,ham,,Wat time r ü going to xin's hostel?
+majority_baseline,1921,978,ham,ham,,Yar i wanted 2 scold u yest but late already... I where got zhong se qing you? If u ask me b4 he ask me then i'll go out w u all lor. N u still can act so real.
+majority_baseline,4496,979,ham,ham,,Man this bus is so so so slow. I think you're gonna get there before me
+majority_baseline,1526,980,ham,ham,,Hi:)cts employee how are you?
+majority_baseline,255,981,ham,ham,,"Ups which is 3days also, and the shipping company that takes 2wks. The other way is usps which takes a week but when it gets to lag you may have to bribe nipost to get your stuff."
+majority_baseline,4384,982,ham,ham,,yeah sure thing mate haunt got all my stuff sorted but im going sound anyway promoting hex for .by the way who is this? dont know number. Joke
+majority_baseline,1433,983,ham,ham,,"My painful personal thought- ""I always try to keep everybody happy all the time. But nobody recognises me when i am alone"""
+majority_baseline,4821,984,ham,ham,,Got smaller capacity one? Quite ex...
+majority_baseline,3053,985,ham,ham,,"Awesome question with a cute answer: Someone asked a boy ""how is ur life?"" . . He smiled &amp; answered: . . ""She is fine!"" Gudnite"
+majority_baseline,1749,986,ham,ham,,I think u have the wrong number.
+majority_baseline,4003,987,ham,ham,,He's just gonna worry for nothing. And he won't give you money its no use.
+majority_baseline,763,988,ham,ham,,"We are at grandmas. Oh dear, u still ill? I felt Shit this morning but i think i am just hungover! Another night then. We leave on sat."
+majority_baseline,1299,989,ham,ham,,"K so am I, how much for an 8th? Fifty?"
+majority_baseline,4653,990,spam,ham,false_negative,A £400 XMAS REWARD IS WAITING FOR YOU! Our computer has randomly picked you from our loyal mobile customers to receive a £400 reward. Just call 09066380611 
+majority_baseline,1424,991,spam,ham,false_negative,Congratulations ur awarded either £500 of CD gift vouchers & Free entry 2 our £100 weekly draw txt MUSIC to 87066 TnCs www.Ldew.com 1 win150ppmx3age16
+majority_baseline,3464,992,spam,ham,false_negative,Bloomberg -Message center +447797706009 Why wait? Apply for your future http://careers. bloomberg.com
+majority_baseline,4344,993,ham,ham,,Ha! I wouldn't say that I just didn't read anything into way u seemed. I don't like 2 be judgemental....i save that for fridays in the pub!
+majority_baseline,285,994,ham,ham,,Okie...
+majority_baseline,4263,995,ham,ham,,Pls dont forget to study
+majority_baseline,955,996,ham,ham,,Also remember to get dobby's bowl from your car
+majority_baseline,4688,997,ham,ham,,But pls dont play in others life.
+majority_baseline,3939,998,ham,ham,,"Yeah, in fact he just asked if we needed anything like an hour ago. When and how much?"
+majority_baseline,4116,999,ham,ham,,Where are you ? What do you do ? How can you stand to be away from me ? Doesn't your heart ache without me ? Don't you wonder of me ? Don't you crave me ?
+majority_baseline,486,1000,ham,ham,,You should change your fb to jaykwon thuglyfe falconerf
+majority_baseline,4974,1001,ham,ham,,I'm fine. Hope you are good. Do take care.
+majority_baseline,4309,1002,ham,ham,,I guess it is useless calling u 4 something important.
+majority_baseline,4462,1003,ham,ham,,This is wishing you a great day. Moji told me about your offer and as always i was speechless. You offer so easily to go to great lengths on my behalf and its stunning. My exam is next friday. After that i will keep in touch more. Sorry.
+majority_baseline,3324,1004,ham,ham,,Ok darlin i supose it was ok i just worry too much.i have to do some film stuff my mate and then have to babysit again! But you can call me there.xx
+majority_baseline,55,1005,spam,ham,false_negative,SMS. ac Sptv: The New Jersey Devils and the Detroit Red Wings play Ice Hockey. Correct or Incorrect? End? Reply END SPTV
+majority_baseline,1642,1006,ham,ham,,"Alright, we're all set here, text the man"
+majority_baseline,198,1007,ham,ham,,Did u got that persons story
+majority_baseline,1026,1008,ham,ham,,Hasn't that been the pattern recently crap weekends?
+majority_baseline,1358,1009,ham,ham,,U ned to convince him tht its not possible witot hurting his feeling its the main
+majority_baseline,2528,1010,ham,ham,,Do u noe how 2 send files between 2 computers?
+majority_baseline,89,1011,ham,ham,,I'm really not up to it still tonight babe
+majority_baseline,2146,1012,spam,ham,false_negative,FreeMsg: Hey - I'm Buffy. 25 and love to satisfy men. Home alone feeling randy. Reply 2 C my PIX! QlynnBV Help08700621170150p a msg Send stop to stop txts
+majority_baseline,3410,1013,spam,ham,false_negative,Do you want a New Nokia 3510i colour phone DeliveredTomorrow? With 300 free minutes to any mobile + 100 free texts + Free Camcorder reply or call 08000930705
+majority_baseline,431,1014,ham,ham,,I wnt to buy a BMW car urgently..its vry urgent.but hv a shortage of  &lt;#&gt; Lacs.there is no source to arng dis amt. &lt;#&gt; lacs..thats my prob
+majority_baseline,5332,1015,ham,ham,,"Sir, waiting for your letter."
+majority_baseline,4257,1016,spam,ham,false_negative,Block Breaker now comes in deluxe format with new features and great graphics from T-Mobile. Buy for just £5 by replying GET BBDELUXE and take the challenge
+majority_baseline,3178,1017,ham,ham,,Havent still waitin as usual... Ü come back sch oredi?
+majority_baseline,345,1018,ham,ham,,Am not interested to do like that.
+majority_baseline,3948,1019,ham,ham,,How u doin baby girl ?? hope u are okay every time I call ure phone is off! I miss u get in touch
+majority_baseline,1403,1020,ham,ham,,Kaiez... Enjoy ur tuition... Gee... Thk e second option sounds beta... I'll go yan jiu den msg u...
+majority_baseline,330,1021,ham,ham,,"Cool, text me when you're parked"
+majority_baseline,2462,1022,ham,ham,,i cant talk to you now.i will call when i can.dont keep calling.
+majority_baseline,1829,1023,ham,ham,,Hey gorgeous man. My work mobile number is. Have a good one babe. Squishy Mwahs.
+majority_baseline,855,1024,ham,ham,,"""AH POOR BABY!HOPE URFEELING BETTERSN LUV! PROBTHAT OVERDOSE OF WORK HEY GO CAREFUL SPK 2 U SN LOTS OF LOVEJEN XXX."""
+majority_baseline,2886,1025,ham,ham,,Cbe is really good nowadays:)lot of shop and showrooms:)city is shaping good.
+majority_baseline,2876,1026,ham,ham,,Crucify is c not s. You should have told me earlier.
+majority_baseline,321,1027,ham,ham,,"Coffee cake, i guess..."
+majority_baseline,1052,1028,ham,ham,,Are you available for soiree on June 3rd?
+majority_baseline,5080,1029,spam,ham,false_negative,Do you want a New Nokia 3510i colour phone DeliveredTomorrow? With 300 free minutes to any mobile + 100 free texts + Free Camcorder reply or call 08000930705.
+majority_baseline,2397,1030,ham,ham,,"Babe, I'm back ... Come back to me ..."
+majority_baseline,5308,1031,ham,ham,,"""Hi missed your Call and my mumHas beendropping red wine all over theplace! what is your adress?"""

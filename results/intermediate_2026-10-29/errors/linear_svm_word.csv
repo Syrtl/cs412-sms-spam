@@ -1,0 +1,22 @@
+method,row_id,test_position,true_label,predicted_label,error_type,message
+linear_svm_word,2403,24,spam,ham,false_negative,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)
+linear_svm_word,2380,109,ham,spam,false_positive,"Hi, Mobile no.  &lt;#&gt;  has added you in their contact list on www.fullonsms.com It s a great place to send free sms to people For more visit fullonsms.com"
+linear_svm_word,4476,178,spam,ham,false_negative,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min
+linear_svm_word,5540,197,spam,ham,false_negative,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX
+linear_svm_word,1470,198,spam,ham,false_negative,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL
+linear_svm_word,1270,202,spam,ham,false_negative,Can U get 2 phone NOW? I wanna chat 2 set up meet Call me NOW on 09096102316 U can cum here 2moro Luv JANE xx Calls£1/minmoremobsEMSPOBox45PO139WA
+linear_svm_word,4017,209,spam,ham,false_negative,You will be receiving this week's Triple Echo ringtone shortly. Enjoy it!
+linear_svm_word,752,210,spam,ham,false_negative,"Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?"
+linear_svm_word,418,265,ham,spam,false_positive,Alright i have a new goal now
+linear_svm_word,3575,284,spam,ham,false_negative,You won't believe it but it's true. It's Incredible Txts! Reply G now to learn truly amazing things that will blow your mind. From O2FWD only 18p/txt
+linear_svm_word,46,386,ham,spam,false_positive,No calls..messages..missed calls
+linear_svm_word,530,435,spam,ham,false_negative,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750
+linear_svm_word,1459,498,spam,ham,false_negative,CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA
+linear_svm_word,69,515,spam,ham,false_negative,"Did you hear about the new ""Divorce Barbie""? It comes with all of Ken's stuff!"
+linear_svm_word,714,643,spam,ham,false_negative,08714712388 between 10am-7pm Cost 10p
+linear_svm_word,5088,656,ham,spam,false_positive,Sorry i missed your call. Can you please call back.
+linear_svm_word,956,722,spam,ham,false_negative,Filthy stories and GIRLS waiting for your
+linear_svm_word,2775,747,spam,ham,false_negative,How come it takes so little time for a child who is afraid of the dark to become a teenager who wants to stay out all night?
+linear_svm_word,4915,779,spam,ham,false_negative,"Goal! Arsenal 4 (Henry, 7 v Liverpool 2 Henry scores with a simple shot from 6 yards from a pass by Bergkamp to give Arsenal a 2 goal margin after 78 mins."
+linear_svm_word,4703,795,ham,spam,false_positive,I liked the new mobile
+linear_svm_word,4489,926,ham,spam,false_positive,Miss call miss call khelate kintu opponenter miss call dhorte lage. Thats d rule. One with great phone receiving quality wins.

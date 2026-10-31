@@ -1,0 +1,123 @@
+{
+  "source_file": "/private/tmp/cs412-intermediate-20261029/SMSSpamCollection",
+  "source_bytes": 477907,
+  "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "parser": {
+    "encoding": "utf-8-sig (strict)",
+    "record_rule": "One physical line; split at first TAB; preserve remaining message text.",
+    "row_id_rule": "Original 1-based physical line number in the source TSV.",
+    "physical_lines": 5574,
+    "blank_lines_skipped": 0,
+    "malformed_lines": 0,
+    "invalid_label_lines": 0,
+    "empty_message_lines": 0,
+    "valid_records": 5574,
+    "errors": []
+  },
+  "raw_label_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "deduplication": {
+    "identity_rule": "' '.join(message.lower().split())",
+    "input_to_models": "Original message; only TfidfVectorizer's default lowercase transformation.",
+    "normalized_groups": 5159,
+    "groups_with_multiple_rows_including_conflicts": 290,
+    "conflicting_label_groups_removed": 0,
+    "conflicting_rows_removed": 0,
+    "nonconflicting_duplicate_rows_removed": 415,
+    "total_rows_removed": 415,
+    "clean_records": 5159
+  },
+  "clean_label_counts": {
+    "ham": 4517,
+    "spam": 642
+  },
+  "train_records": 4127,
+  "test_records": 1032,
+  "train_label_counts": {
+    "ham": 3613,
+    "spam": 514
+  },
+  "test_label_counts": {
+    "ham": 904,
+    "spam": 128
+  },
+  "split_integrity_checks": {
+    "clean_row_ids_unique": true,
+    "normalized_identities_unique_after_cleaning": true,
+    "train_test_row_ids_disjoint": true,
+    "train_test_normalized_identities_disjoint": true,
+    "split_covers_every_clean_record": true,
+    "cv_training_validation_positions_disjoint": true,
+    "every_cv_fold_covers_the_training_partition": true,
+    "each_training_record_validates_in_exactly_one_cv_fold": true
+  },
+  "cv_folds": [
+    {
+      "fold": 1,
+      "training_records": 3301,
+      "validation_records": 826,
+      "training_label_counts": {
+        "ham": 2890,
+        "spam": 411
+      },
+      "validation_label_counts": {
+        "ham": 723,
+        "spam": 103
+      }
+    },
+    {
+      "fold": 2,
+      "training_records": 3301,
+      "validation_records": 826,
+      "training_label_counts": {
+        "ham": 2890,
+        "spam": 411
+      },
+      "validation_label_counts": {
+        "ham": 723,
+        "spam": 103
+      }
+    },
+    {
+      "fold": 3,
+      "training_records": 3302,
+      "validation_records": 825,
+      "training_label_counts": {
+        "ham": 2890,
+        "spam": 412
+      },
+      "validation_label_counts": {
+        "ham": 723,
+        "spam": 102
+      }
+    },
+    {
+      "fold": 4,
+      "training_records": 3302,
+      "validation_records": 825,
+      "training_label_counts": {
+        "ham": 2891,
+        "spam": 411
+      },
+      "validation_label_counts": {
+        "ham": 722,
+        "spam": 103
+      }
+    },
+    {
+      "fold": 5,
+      "training_records": 3302,
+      "validation_records": 825,
+      "training_label_counts": {
+        "ham": 2891,
+        "spam": 411
+      },
+      "validation_label_counts": {
+        "ham": 722,
+        "spam": 103
+      }
+    }
+  ]
+}

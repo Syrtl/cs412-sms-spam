@@ -1,0 +1,94 @@
+Comparing Word and Character Features for SMS Spam Detection
+CS 412 Intermediate Project Report
+Amir Syrtlanov and Artur Mun
+October 29, 2026
+
+
+Problem and project focus
+
+
+The detection of spam messages in SMS is about taking a binary decision – whether a message is either spam or ham, or in simpler terms – not regarded as spam. Not detecting spam is bad, but also considering a harmless message spam can lead to negative consequences, which is why it’s important to make a comparison between standard classifiers in the context of the same set of data and methodology. The key question is whether characters perform better in spam detection than words, and whether we can improve detection at the expense of some false positives.
+
+The comparison will include Multinomial Naive Bayes, logistic regression and linear support vector machine. Classifiers will use either TF-IDF word features or TF-IDF character features, leading to six combinations. The classifiers are tested and are not proposed as new algorithms.
+
+The research article [2] explains the foundations of the benchmark and filtering of the SMS. The previous studies conducted in the area of short-message filtering [3] create a pretext of the interest in checking the representation and the classifier used. The article summarizes the studies of SMS spam filtering [4] considering the data for evaluation and pre-processing according to a greater issue of the problem being researched. The current study utilizes one split as well as one small tuning grid in order to make the comparison of words and characters simple.
+
+
+Data and preparation
+
+
+The initial UCI archive was saved on October 29, 2026. The dataset contains 5,574 messages that have valid ham or spam labels. Each line in the dataset consists of a label, tab, and a message. There are neither empty messages nor improper labeling. The present page related to the UCI dataset indicates that CC BY 4.0 [1] is controlling the license agreements regarding the collection of the dataset.
+
+Duplicate identity is defined by message lowercasing and replacing groups of spaces with single spaces. One original-text representative is kept from each group unless the same normalized message has conflicting labels; no conflicts occurred here. In total, 415 extra rows from 290 repeated groups were excluded. After going through all duplicates, total number of messages left are 5159. Original message text is kept for modeling purposes. Punctuation was not eliminated before vectorization.
+
+Duplicate messages would not appear in both training and test sets. But not all of the near-duplicate records, types of misspellings, and formatting differences would be excluded. The data for the experimented texts was collected from older collections and has been assembled from different sources.
+
+
+Completed methods and evaluation
+
+
+For getting 80 percent of training data and 20 percent of testing data, stratified split was executed using random seed 412. After the split, a total of 4,127 training messages and 1,032 test messages were achieved in all pipelines. The label balance is achieved with the data being stratified. The original line number, normalized text hash, and partition detail of the split data are preserved in the data. The split also asserts that the training and testing identities remain distinct in the process.
+
+The TF-IDF method is used for generating sparse weightage for different term words. The TF-IDF method weights terms by their frequency in a message and downweights terms common across training messages. Unigrams and bigrams are used in the word features, while in character features, three to five character sequences are processed by the character analyzer, including letters, spaces and punctuation. Vectorizers make the text to lower case, ensure L2 normalization, and do not apply a stopword list. The standard word tokenization method does not consider punctuation and single-letter words while character analyzer preserves characters in the test data.
+
+In the process of smoothing, Naive Bayes relies on class-conditional feature probabilities. Logistic regression is utilized to identify the linear decision threshold through logistic loss. The second machine learning algorithm is the Linear SVM, which learns the maximum margin separability. This experiment entails varying classifiers and representations on the same data and hyperparameters tuning methods and settings. The logistic regression algorithm uses liblinear with a maximum of 2,000 iterations. The second recommendation is the Linear SVM which utilizes the dual version with a maximum of 10,000 iterations.
+
+The parameters were selected based on the five-fold stratified cross-validation on the training dataset with random seed 412. TF-IDF vectorizer is applied in each scikit-learn [5] pipeline since it learns the vocabulary and inverse documents’ frequency in each fold of training. In case of fitting the vectorizer before cross-validation, it would bring the influence of the validation textual data thus it is not done in the course of this experiment.
+
+In this procedure, every pipeline examines three values, which results in a total of 18 candidates and 90 validation-fold fits, despite the fact that every chosen configuration is remade with all training messages. All of the six searches are processed and stored before making the predictions using the test samples. Then a fixed test set is used in order to compare different pipelines, while all model parameters remain unchanged due to separate findings.
+
+Spam is termed as positive class. The term precision refers to the percentage of predicted spam that is spam in reality, while recall refers to the share of spam identified as such. In turn, F1 score is considered to be the value got with the help of harmonic mean. Ham’s false positive rate stands for the number of legitimate messages wrongly identified as spam over the total number of hams. Traditional accuracy is considered as the second parameter. It is necessary to note that the majority class can demonstrate quite high results of accuracy in this unbalanced set without actually being able to detect spam.
+
+
+Initial experimental results
+
+
+The mean training cross-validations F1 for the chosen parameter and the held-out test metrics is shown in the table. All precision, recall and F1 metrics refer only to spam. The false-positive section refers to the percentage of the 904 test ham messages incorrectly labeled spam. The displayed figures are approximated. However, exact data along with all the unprocessed candidate parameters are in the experimental results.
+
+In terms of mean training cross-validations F1, character SVM ranked the first position among the examined six types. It has also the maximum F1 in the testing stage - 0.947. It has managed to identify 117 out of 128 spam messages; meanwhile 2 messages out of the 904 ham messages were detected wrongly. Character SVM has a higher test F1 than word SVM.
+
+The impact of representation differs among classifiers. In terms of case of Naive Bayes, character features improve F1 from 0.897 to 0.916 with one false positive for each representation. The character F1 for logistic regression is lower than that of words with scores of 0.893 and 0.903, respectively. The value of C for both types of logistic regression is 10. C is also 10 for both types of SVM and alpha is equal to 0.1 in case of both types of Naive Bayes as well. As a result, character features generate good results only when some classifiers are deployed.
+
+In this case, TN stands for ham that was correctly identified as ham, FP designates ham that was mistakenly classified as spam, FN means spam that was missed, and TP means spam that was correctly identified. Majority baseline accuracy is equal to 87.6% but it does not have any capability of spam detection since its recall and F1 equal 0. The above example illustrates that the evaluation of the filter cannot be based solely on the number of correctly identified instances.
+
+In the vocabulary of the system, the total features are 42,289 in contrast to the number of features for characters, which is 132,072. The amount of time needed to refit a full training including TF-IDF, lies between 0.06 to 0.08 seconds for word pipelines and 0.31 to 0.44 seconds for character pipelines. The mentioned time concerns only the time of the local run and it cannot be considered as the overall speed ranking. The complete time can be calculated separately in order to include cross-validation and final refitting. No warnings regarding convergence and prediction were noticed.
+
+
+Error review and limitations
+
+
+The results of initial analysis of the errors saved show that it is important to analyze errors in positive predictions. For instance, the original record number 4703 is a ham message incorrectly labeled spam by both SVM variants and says that the person liked a new mobile phone. The relationship between mobile vocabulary and advertisement could be responsible for it. The original record number 5088 says "Sorry i missed your call. Can you please call back." and this record is regarded by word-SVM as a spam message, whereas character SVM recognizes it correctly.
+
+When trying to identify missed spam messages, one must go beyond mere examination of a small sample of texts. One of the texts from the dataset that merits examination for its spam classification is Record 69 that jokes about Divorce Barbie which is labeled spam in the supplied collection. Both SVM variants predict it to be “ham.” Despite this prediction, the label remains unchanged. This instance cannot be understood simply by studying the messages because one cannot tell whether it is a case of spam with unusual properties, uncertainty of the label, or lack of context. These examples are selected for explanation and were not used to change settings after test evaluation.
+
+There are 128 spam messages in the test partition, and detecting one additional spam message would change recall by roughly 0.78 percentage points. The F1 scores obtained in the analysis do not constitute statistical tests. Identical situations can occur in various duplications even after normalization. One needs to test the method in another way for coming up with a valid assessment of the method.
+
+
+Reproducibility and remaining work
+
+
+Reproducibility evidence
+
+Runtime: Python 3.12.14; NumPy 2.3.5; SciPy 1.16.3; scikit-learn 1.7.2
+
+Saved evidence: Source checksum; seed; configuration; split and folds; 18 candidate scores; 90 fold scores; predictions; errors; package versions
+
+Identical-settings rerun: Same split, parameters, metrics and predictions; not an independent test sample
+
+The primary comparison and inspection of the errors is completed. The next steps before the completion of the report include completing the thorough taxonomization of errors, considering any potentials for similar models, better elucidation of uncertainty, and preparing of the presentation. Any further explorations of the model or cut-off points have to be carried out applying training cross-validation and not on the said set of tests that has already been examined.
+
+The tasks of Amir include data verification, preprocessing and the Naive Bayes models. Artur is responsible for logistic regression, SVM modeling and creating comparison tables. Both participants share evaluation, error processing, checking the results and report preparation. This is the team's division of responsibilities. The intermediate report is due November 1 at 11:59 p.m. According to the course announcement posted on October 30, the final report is due December 1 at 11:59 p.m.
+
+
+References
+
+
+[1] The collection of the SMS Spam data was created by T. Almeida and J. Hidalgo in 2011 and is publicly available in the UCI Machine Learning Repository. The data has DOI 10.24432/C5CC84, and the document is under CC BY 4.0 license.
+
+[2] The publication of T. A. Almeida, J. M. Gomez Hidalgo, and A. Yamakami (2011), “Contributions to the study of SMS spam filtering: new collection and results,” was published in DocEng. The DOI for the publication is 10.1145/2034691.2034742.
+
+[3] G. V. Cormack, J. M. Gomez Hidalgo, and E. Puertas Sanz published “Spam filtering for short messages” in CIKM (2007). The DOI is 10.1145/1321440.1321486.
+
+[4] The article “SMS spam filtering: Methods and data” was written by S. J. Delany. M. Buckley, and D. Greene (2012) and published in Expert Systems with Applications 39 (10), 9899-9908. The DOI for this article is 10.1016/j.eswa.2012.02.053.
+
+[5] The documentation for Scikit-learn can be accessed at https://scikit-learn.org/stable/. Accessed October 29, 2026.

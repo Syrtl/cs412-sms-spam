@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "test_evaluation_started": true,
+  "holdout_evaluations_per_method": {
+    "majority_baseline": 1,
+    "multinomial_nb_word": 1,
+    "multinomial_nb_character": 1,
+    "logistic_regression_word": 1,
+    "logistic_regression_character": 1,
+    "linear_svm_word": 1,
+    "linear_svm_character": 1
+  },
+  "completed_at_utc": "2026-10-29T14:52:34.445977+00:00"
+}

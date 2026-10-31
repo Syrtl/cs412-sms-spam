@@ -1,0 +1,97 @@
+{
+  "selected_at_utc": "2026-10-29T14:52:34.202002+00:00",
+  "test_evaluation_started": false,
+  "methods": [
+    {
+      "method": "majority_baseline",
+      "model": "majority_baseline",
+      "features": "none",
+      "best_parameters": {
+        "strategy": "most_frequent"
+      },
+      "best_cv_f1_spam": null,
+      "best_candidate_index": null,
+      "gridsearch_seconds": null,
+      "refit_seconds": 0.0002410421147942543,
+      "feature_count": 0
+    },
+    {
+      "method": "multinomial_nb_word",
+      "model": "multinomial_nb",
+      "features": "word",
+      "best_parameters": {
+        "classifier__alpha": 0.1
+      },
+      "best_cv_f1_spam": 0.9327725631612293,
+      "best_candidate_index": 0,
+      "gridsearch_seconds": 0.9010739168152213,
+      "refit_seconds": 0.060003042221069336,
+      "feature_count": 42289
+    },
+    {
+      "method": "multinomial_nb_character",
+      "model": "multinomial_nb",
+      "features": "character",
+      "best_parameters": {
+        "classifier__alpha": 0.1
+      },
+      "best_cv_f1_spam": 0.9218055396132959,
+      "best_candidate_index": 0,
+      "gridsearch_seconds": 4.69013729179278,
+      "refit_seconds": 0.30796170234680176,
+      "feature_count": 132072
+    },
+    {
+      "method": "logistic_regression_word",
+      "model": "logistic_regression",
+      "features": "word",
+      "best_parameters": {
+        "classifier__C": 10.0
+      },
+      "best_cv_f1_spam": 0.9304726001640045,
+      "best_candidate_index": 2,
+      "gridsearch_seconds": 1.0029267920181155,
+      "refit_seconds": 0.0707089900970459,
+      "feature_count": 42289
+    },
+    {
+      "method": "logistic_regression_character",
+      "model": "logistic_regression",
+      "features": "character",
+      "best_parameters": {
+        "classifier__C": 10.0
+      },
+      "best_cv_f1_spam": 0.9211093083420216,
+      "best_candidate_index": 2,
+      "gridsearch_seconds": 5.266378957778215,
+      "refit_seconds": 0.3602170944213867,
+      "feature_count": 132072
+    },
+    {
+      "method": "linear_svm_word",
+      "model": "linear_svm",
+      "features": "word",
+      "best_parameters": {
+        "classifier__C": 10.0
+      },
+      "best_cv_f1_spam": 0.9416776359413161,
+      "best_candidate_index": 2,
+      "gridsearch_seconds": 1.05768037494272,
+      "refit_seconds": 0.08057022094726562,
+      "feature_count": 42289
+    },
+    {
+      "method": "linear_svm_character",
+      "model": "linear_svm",
+      "features": "character",
+      "best_parameters": {
+        "classifier__C": 10.0
+      },
+      "best_cv_f1_spam": 0.950142733064677,
+      "best_candidate_index": 2,
+      "gridsearch_seconds": 5.558223791886121,
+      "refit_seconds": 0.4393489360809326,
+      "feature_count": 132072
+    }
+  ]
+}
