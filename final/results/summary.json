@@ -1,0 +1,385 @@
+{
+  "data": {
+    "raw": 5574,
+    "raw_label_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "duplicates_removed": 415,
+    "conflict_rows_removed": 0,
+    "clean": 5159,
+    "clean_label_counts": {
+      "ham": 4517,
+      "spam": 642
+    },
+    "train": 4127,
+    "train_label_counts": {
+      "ham": 3613,
+      "spam": 514
+    },
+    "test": 1032,
+    "test_label_counts": {
+      "ham": 904,
+      "spam": 128
+    }
+  },
+  "protocol": {
+    "selection_metric": "Mean spam-class F1 on five previously fixed training folds",
+    "classifier_grid": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "tfidf": {
+      "word": {
+        "n_grams": [
+          1,
+          2
+        ]
+      },
+      "character": {
+        "n_grams": [
+          3,
+          5
+        ]
+      },
+      "combined": "Concatenate independently L2-normalized blocks with equal weights"
+    },
+    "selected_model_rule": "Highest training-fold mean spam F1; method name breaks ties",
+    "split": "Archived stratified 80/20 split and exact training folds; seed 412",
+    "holdout_reused": true,
+    "holdout_interpretation": "Already inspected during the intermediate stage. Final results are descriptive on the same benchmark, not an independent replication.",
+    "holdout_fit_rule": "Complete all searches on training data and record selections before test predictions",
+    "bootstrap": {
+      "repeats": 4000,
+      "seed": 412,
+      "method": "Paired percentile intervals resampling ham and spam test rows separately; fitted models stay fixed"
+    },
+    "data_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+    "manifest_sha256": "1bb18ec75655aaf27899edc2de878e6c2323d172da37c192aec29cee3d9491c5"
+  },
+  "models": [
+    {
+      "name": "majority_baseline",
+      "family": "majority_baseline",
+      "features": "none",
+      "parameter": null,
+      "best_parameter": null,
+      "mean_cv_f1": null,
+      "std_cv_f1": null,
+      "feature_count": 0,
+      "search_seconds": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positives": 0,
+      "false_negatives": 128,
+      "true_positives": 0,
+      "true_negatives": 904,
+      "accuracy": 0.875968992248062,
+      "ham_fpr": 0.0
+    },
+    {
+      "name": "multinomial_nb_word",
+      "family": "multinomial_nb",
+      "features": "word",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9327725631612293,
+      "std_cv_f1": 0.011479610591979716,
+      "feature_count": 42289,
+      "search_seconds": 0.9609362500486895,
+      "precision": 0.9905660377358491,
+      "recall": 0.8203125,
+      "f1": 0.8974358974358975,
+      "false_positives": 1,
+      "false_negatives": 23,
+      "true_positives": 105,
+      "true_negatives": 903,
+      "accuracy": 0.9767441860465116,
+      "ham_fpr": 0.0011061946902654867
+    },
+    {
+      "name": "multinomial_nb_character",
+      "family": "multinomial_nb",
+      "features": "character",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9218055396132959,
+      "std_cv_f1": 0.014960365315471841,
+      "feature_count": 132072,
+      "search_seconds": 4.983976540970616,
+      "precision": 0.990909090909091,
+      "recall": 0.8515625,
+      "f1": 0.9159663865546218,
+      "false_positives": 1,
+      "false_negatives": 19,
+      "true_positives": 109,
+      "true_negatives": 903,
+      "accuracy": 0.9806201550387597,
+      "ham_fpr": 0.0011061946902654867
+    },
+    {
+      "name": "logistic_regression_word",
+      "family": "logistic_regression",
+      "features": "word",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9304726001640045,
+      "std_cv_f1": 0.013431562587251356,
+      "feature_count": 42289,
+      "search_seconds": 1.055054874974303,
+      "precision": 0.981651376146789,
+      "recall": 0.8359375,
+      "f1": 0.9029535864978903,
+      "false_positives": 2,
+      "false_negatives": 21,
+      "true_positives": 107,
+      "true_negatives": 902,
+      "accuracy": 0.9777131782945736,
+      "ham_fpr": 0.0022123893805309734
+    },
+    {
+      "name": "logistic_regression_character",
+      "family": "logistic_regression",
+      "features": "character",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9211093083420216,
+      "std_cv_f1": 0.022506141123032123,
+      "feature_count": 132072,
+      "search_seconds": 5.465526584011968,
+      "precision": 0.9904761904761905,
+      "recall": 0.8125,
+      "f1": 0.8927038626609443,
+      "false_positives": 1,
+      "false_negatives": 24,
+      "true_positives": 104,
+      "true_negatives": 903,
+      "accuracy": 0.9757751937984496,
+      "ham_fpr": 0.0011061946902654867
+    },
+    {
+      "name": "linear_svm_word",
+      "family": "linear_svm",
+      "features": "word",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9416776359413161,
+      "std_cv_f1": 0.020553395758481877,
+      "feature_count": 42289,
+      "search_seconds": 1.1323154999990948,
+      "precision": 0.9495798319327731,
+      "recall": 0.8828125,
+      "f1": 0.9149797570850202,
+      "false_positives": 6,
+      "false_negatives": 15,
+      "true_positives": 113,
+      "true_negatives": 898,
+      "accuracy": 0.9796511627906976,
+      "ham_fpr": 0.00663716814159292
+    },
+    {
+      "name": "linear_svm_character",
+      "family": "linear_svm",
+      "features": "character",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.950142733064677,
+      "std_cv_f1": 0.008747430137125967,
+      "feature_count": 132072,
+      "search_seconds": 6.08355716697406,
+      "precision": 0.9831932773109243,
+      "recall": 0.9140625,
+      "f1": 0.9473684210526315,
+      "false_positives": 2,
+      "false_negatives": 11,
+      "true_positives": 117,
+      "true_negatives": 902,
+      "accuracy": 0.9874031007751938,
+      "ham_fpr": 0.0022123893805309734
+    },
+    {
+      "name": "multinomial_nb_combined",
+      "family": "multinomial_nb",
+      "features": "combined",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9450170626670704,
+      "std_cv_f1": 0.015110168510022252,
+      "feature_count": 174361,
+      "search_seconds": 5.8630142089677975,
+      "precision": 0.9826086956521739,
+      "recall": 0.8828125,
+      "f1": 0.9300411522633745,
+      "false_positives": 2,
+      "false_negatives": 15,
+      "true_positives": 113,
+      "true_negatives": 902,
+      "accuracy": 0.9835271317829457,
+      "ham_fpr": 0.0022123893805309734
+    },
+    {
+      "name": "logistic_regression_combined",
+      "family": "logistic_regression",
+      "features": "combined",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9371566068620627,
+      "std_cv_f1": 0.00962299160166963,
+      "feature_count": 174361,
+      "search_seconds": 6.414499957987573,
+      "precision": 0.990909090909091,
+      "recall": 0.8515625,
+      "f1": 0.9159663865546218,
+      "false_positives": 1,
+      "false_negatives": 19,
+      "true_positives": 109,
+      "true_negatives": 903,
+      "accuracy": 0.9806201550387597,
+      "ham_fpr": 0.0011061946902654867
+    },
+    {
+      "name": "linear_svm_combined",
+      "family": "linear_svm",
+      "features": "combined",
+      "parameter": "C",
+      "best_parameter": 1.0,
+      "mean_cv_f1": 0.9564065161898675,
+      "std_cv_f1": 0.013696128134614197,
+      "feature_count": 174361,
+      "search_seconds": 6.789465249981731,
+      "precision": 0.9829059829059829,
+      "recall": 0.8984375,
+      "f1": 0.9387755102040817,
+      "false_positives": 2,
+      "false_negatives": 13,
+      "true_positives": 115,
+      "true_negatives": 902,
+      "accuracy": 0.9854651162790697,
+      "ham_fpr": 0.0022123893805309734
+    }
+  ],
+  "selected_model": "linear_svm_combined",
+  "svm_bootstrap": [
+    {
+      "variant": "linear_svm_character",
+      "reference": "linear_svm_word",
+      "delta_f1": 0.03238866396761131,
+      "lower_95": 0.002377968443716072,
+      "upper_95": 0.06411478040292376
+    },
+    {
+      "variant": "linear_svm_combined",
+      "reference": "linear_svm_word",
+      "delta_f1": 0.023795753119061458,
+      "lower_95": -0.001210342730506397,
+      "upper_95": 0.0501974515230245
+    },
+    {
+      "variant": "linear_svm_combined",
+      "reference": "linear_svm_character",
+      "delta_f1": -0.00859291084854985,
+      "lower_95": -0.026206918248206285,
+      "upper_95": 0.00850804150009253
+    }
+  ],
+  "error_profiles": [
+    {
+      "true_label": "ham",
+      "trait": "has_digit",
+      "value": false,
+      "messages": 774,
+      "errors": 2,
+      "error_rate": 0.002583979328165375
+    },
+    {
+      "true_label": "ham",
+      "trait": "has_digit",
+      "value": true,
+      "messages": 130,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    {
+      "true_label": "ham",
+      "trait": "has_web_pattern",
+      "value": false,
+      "messages": 900,
+      "errors": 1,
+      "error_rate": 0.0011111111111111111
+    },
+    {
+      "true_label": "ham",
+      "trait": "has_web_pattern",
+      "value": true,
+      "messages": 4,
+      "errors": 1,
+      "error_rate": 0.25
+    },
+    {
+      "true_label": "ham",
+      "trait": "has_currency_symbol",
+      "value": false,
+      "messages": 901,
+      "errors": 2,
+      "error_rate": 0.0022197558268590455
+    },
+    {
+      "true_label": "ham",
+      "trait": "has_currency_symbol",
+      "value": true,
+      "messages": 3,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_digit",
+      "value": false,
+      "messages": 9,
+      "errors": 3,
+      "error_rate": 0.3333333333333333
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_digit",
+      "value": true,
+      "messages": 119,
+      "errors": 10,
+      "error_rate": 0.08403361344537816
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_web_pattern",
+      "value": false,
+      "messages": 108,
+      "errors": 13,
+      "error_rate": 0.12037037037037036
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_web_pattern",
+      "value": true,
+      "messages": 20,
+      "errors": 0,
+      "error_rate": 0.0
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_currency_symbol",
+      "value": false,
+      "messages": 89,
+      "errors": 11,
+      "error_rate": 0.12359550561797752
+    },
+    {
+      "true_label": "spam",
+      "trait": "has_currency_symbol",
+      "value": true,
+      "messages": 39,
+      "errors": 2,
+      "error_rate": 0.05128205128205128
+    }
+  ]
+}

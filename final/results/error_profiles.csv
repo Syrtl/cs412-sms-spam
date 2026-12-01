@@ -1,0 +1,13 @@
+true_label,trait,value,messages,errors,error_rate
+ham,has_digit,False,774,2,0.002583979328165375
+ham,has_digit,True,130,0,0.0
+ham,has_web_pattern,False,900,1,0.0011111111111111111
+ham,has_web_pattern,True,4,1,0.25
+ham,has_currency_symbol,False,901,2,0.0022197558268590455
+ham,has_currency_symbol,True,3,0,0.0
+spam,has_digit,False,9,3,0.3333333333333333
+spam,has_digit,True,119,10,0.08403361344537816
+spam,has_web_pattern,False,108,13,0.12037037037037036
+spam,has_web_pattern,True,20,0,0.0
+spam,has_currency_symbol,False,89,11,0.12359550561797752
+spam,has_currency_symbol,True,39,2,0.05128205128205128

@@ -1,0 +1,36 @@
+{
+  "source_file": "SMSSpamCollection",
+  "source_bytes": 477907,
+  "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "parser": {
+    "encoding": "utf-8-sig (strict)",
+    "record_rule": "One physical line; split at first TAB; preserve remaining message text.",
+    "row_id_rule": "Original 1-based physical line number in the source TSV.",
+    "physical_lines": 5574,
+    "blank_lines_skipped": 0,
+    "malformed_lines": 0,
+    "invalid_label_lines": 0,
+    "empty_message_lines": 0,
+    "valid_records": 5574,
+    "errors": []
+  },
+  "raw_label_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "deduplication": {
+    "identity_rule": "' '.join(message.lower().split())",
+    "input_to_models": "Original message; only TfidfVectorizer's default lowercase transformation.",
+    "normalized_groups": 5159,
+    "groups_with_multiple_rows_including_conflicts": 290,
+    "conflicting_label_groups_removed": 0,
+    "conflicting_rows_removed": 0,
+    "nonconflicting_duplicate_rows_removed": 415,
+    "total_rows_removed": 415,
+    "clean_records": 5159
+  },
+  "clean_label_counts": {
+    "ham": 4517,
+    "spam": 642
+  }
+}

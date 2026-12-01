@@ -1,0 +1,104 @@
+{
+  "selected_model": "linear_svm_combined",
+  "models": [
+    {
+      "name": "linear_svm_combined",
+      "family": "linear_svm",
+      "features": "combined",
+      "parameter": "C",
+      "best_parameter": 1.0,
+      "mean_cv_f1": 0.9564065161898675,
+      "std_cv_f1": 0.013696128134614197,
+      "feature_count": 174361,
+      "search_seconds": 6.789465249981731
+    },
+    {
+      "name": "linear_svm_character",
+      "family": "linear_svm",
+      "features": "character",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.950142733064677,
+      "std_cv_f1": 0.008747430137125967,
+      "feature_count": 132072,
+      "search_seconds": 6.08355716697406
+    },
+    {
+      "name": "multinomial_nb_combined",
+      "family": "multinomial_nb",
+      "features": "combined",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9450170626670704,
+      "std_cv_f1": 0.015110168510022252,
+      "feature_count": 174361,
+      "search_seconds": 5.8630142089677975
+    },
+    {
+      "name": "linear_svm_word",
+      "family": "linear_svm",
+      "features": "word",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9416776359413161,
+      "std_cv_f1": 0.020553395758481877,
+      "feature_count": 42289,
+      "search_seconds": 1.1323154999990948
+    },
+    {
+      "name": "logistic_regression_combined",
+      "family": "logistic_regression",
+      "features": "combined",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9371566068620627,
+      "std_cv_f1": 0.00962299160166963,
+      "feature_count": 174361,
+      "search_seconds": 6.414499957987573
+    },
+    {
+      "name": "multinomial_nb_word",
+      "family": "multinomial_nb",
+      "features": "word",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9327725631612293,
+      "std_cv_f1": 0.011479610591979716,
+      "feature_count": 42289,
+      "search_seconds": 0.9609362500486895
+    },
+    {
+      "name": "logistic_regression_word",
+      "family": "logistic_regression",
+      "features": "word",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9304726001640045,
+      "std_cv_f1": 0.013431562587251356,
+      "feature_count": 42289,
+      "search_seconds": 1.055054874974303
+    },
+    {
+      "name": "multinomial_nb_character",
+      "family": "multinomial_nb",
+      "features": "character",
+      "parameter": "alpha",
+      "best_parameter": 0.1,
+      "mean_cv_f1": 0.9218055396132959,
+      "std_cv_f1": 0.014960365315471841,
+      "feature_count": 132072,
+      "search_seconds": 4.983976540970616
+    },
+    {
+      "name": "logistic_regression_character",
+      "family": "logistic_regression",
+      "features": "character",
+      "parameter": "C",
+      "best_parameter": 10.0,
+      "mean_cv_f1": 0.9211093083420216,
+      "std_cv_f1": 0.022506141123032123,
+      "feature_count": 132072,
+      "search_seconds": 5.465526584011968
+    }
+  ]
+}

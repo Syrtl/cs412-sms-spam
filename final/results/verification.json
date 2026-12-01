@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "archived_methods_reproduced_to_1e_minus_12_tolerance": [
+    "majority_baseline",
+    "multinomial_nb_word",
+    "multinomial_nb_character",
+    "logistic_regression_word",
+    "logistic_regression_character",
+    "linear_svm_word",
+    "linear_svm_character"
+  ],
+  "dataset_and_manifest_sha256_verified": true,
+  "normalized_ids_unique": true,
+  "partition_and_fold_counts_verified": true,
+  "predictions_reconciled": 10320,
+  "metrics_reconciled": 10,
+  "cv_candidates_reconciled": 27,
+  "primary_selection_uses_training_cv": true,
+  "primary_errors_reconciled": 15
+}

@@ -1,0 +1,16 @@
+model,row_id,true_label,predicted_label,error_type,characters,has_digit,has_web_pattern,has_currency_symbol
+linear_svm_combined,2403,spam,ham,false_negative,152,True,False,False
+linear_svm_combined,2380,ham,spam,false_positive,158,False,True,False
+linear_svm_combined,4476,spam,ham,false_negative,65,True,False,False
+linear_svm_combined,1470,spam,ham,false_negative,160,True,False,True
+linear_svm_combined,1270,spam,ham,false_negative,146,True,False,True
+linear_svm_combined,752,spam,ham,false_negative,102,True,False,False
+linear_svm_combined,3575,spam,ham,false_negative,149,True,False,False
+linear_svm_combined,3861,spam,ham,false_negative,138,True,False,False
+linear_svm_combined,1319,spam,ham,false_negative,138,True,False,False
+linear_svm_combined,69,spam,ham,false_negative,78,False,False,False
+linear_svm_combined,714,spam,ham,false_negative,37,True,False,False
+linear_svm_combined,956,spam,ham,false_negative,41,False,False,False
+linear_svm_combined,2775,spam,ham,false_negative,124,False,False,False
+linear_svm_combined,4915,spam,ham,false_negative,155,True,False,False
+linear_svm_combined,4703,ham,spam,false_positive,22,False,False,False

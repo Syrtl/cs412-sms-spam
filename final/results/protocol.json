@@ -1,0 +1,35 @@
+{
+  "selection_metric": "Mean spam-class F1 on five previously fixed training folds",
+  "classifier_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "tfidf": {
+    "word": {
+      "n_grams": [
+        1,
+        2
+      ]
+    },
+    "character": {
+      "n_grams": [
+        3,
+        5
+      ]
+    },
+    "combined": "Concatenate independently L2-normalized blocks with equal weights"
+  },
+  "selected_model_rule": "Highest training-fold mean spam F1; method name breaks ties",
+  "split": "Archived stratified 80/20 split and exact training folds; seed 412",
+  "holdout_reused": true,
+  "holdout_interpretation": "Already inspected during the intermediate stage. Final results are descriptive on the same benchmark, not an independent replication.",
+  "holdout_fit_rule": "Complete all searches on training data and record selections before test predictions",
+  "bootstrap": {
+    "repeats": 4000,
+    "seed": 412,
+    "method": "Paired percentile intervals resampling ham and spam test rows separately; fitted models stay fixed"
+  },
+  "data_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "manifest_sha256": "1bb18ec75655aaf27899edc2de878e6c2323d172da37c192aec29cee3d9491c5"
+}
